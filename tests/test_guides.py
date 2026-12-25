@@ -8,11 +8,11 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_96_guides_and_28_templates_indexed_and_clean():
+def test_all_99_guides_and_30_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
     templates = sorted((ROOT / "templates").rglob("*.md"))
-    assert len(guides) == 96, f"expected 96 guides, found {len(guides)}"
-    assert len(templates) == 28, f"expected 28 Grok Bot templates, found {len(templates)}"
+    assert len(guides) == 99, f"expected 99 guides, found {len(guides)}"
+    assert len(templates) == 30, f"expected 30 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides + templates:
         rel = str(g.relative_to(ROOT))
@@ -25,8 +25,10 @@ def test_all_96_guides_and_28_templates_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_21_jsonl_datasets_valid():
+def test_all_23_jsonl_datasets_valid():
     specs = [
+        ("lawful_search_operators_and_dorks_64.jsonl", 64, "query_template"),
+        ("github_24_programming_languages_swarm.jsonl", 1528, "url"),
         ("global_search_engines_and_archives.jsonl", 123, "home_url"),
         ("github_directories_and_systems_swarm.jsonl", 1949, "url"),
         ("grok_bot_template_library_1086.jsonl", 1086, "base_template"),
@@ -35,7 +37,7 @@ def test_all_21_jsonl_datasets_valid():
         ("entity_archetype_stacks_8.jsonl", 8, "archetype_id"),
         ("public_company_sec_benchmarks.jsonl", 8, "sec_url"),
         ("bluecollar_trades_catalog_40.jsonl", 40, "guide"),
-        ("grok_bot_templates.jsonl", 28, "file"),
+        ("grok_bot_templates.jsonl", 30, "file"),
         ("daily_ai_timeseries_cpu_feeds.jsonl", 22, "url"),
         ("marketing_creator_community_sources.jsonl", 15, "url"),
         ("timeseries_and_cpu_llm_reference_catalog.jsonl", 14, "url"),
@@ -60,7 +62,7 @@ def test_all_21_jsonl_datasets_valid():
             val = r.get(key, "")
             if "url" in key:
                 assert val.startswith("https://"), f"{name}: bad url {val}"
-            elif key == "archetype_id":
+            elif key in ("archetype_id", "query_template"):
                 assert bool(val)
             else:
                 assert (ROOT / val).is_file(), f"{name}: missing file {val}"
