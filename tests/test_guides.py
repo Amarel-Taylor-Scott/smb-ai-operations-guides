@@ -8,10 +8,10 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_99_guides_and_30_templates_indexed_and_clean():
+def test_all_101_guides_and_30_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
     templates = sorted((ROOT / "templates").rglob("*.md"))
-    assert len(guides) == 99, f"expected 99 guides, found {len(guides)}"
+    assert len(guides) == 101, f"expected 101 guides, found {len(guides)}"
     assert len(templates) == 30, f"expected 30 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides + templates:
@@ -25,8 +25,10 @@ def test_all_99_guides_and_30_templates_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_23_jsonl_datasets_valid():
+def test_all_25_jsonl_datasets_valid():
     specs = [
+        ("zero_key_utility_normalization_apis_22.jsonl", 22, "probe_url"),
+        ("oss_normalization_utility_systems_14.jsonl", 14, "url"),
         ("lawful_search_operators_and_dorks_64.jsonl", 64, "query_template"),
         ("github_24_programming_languages_swarm.jsonl", 1528, "url"),
         ("global_search_engines_and_archives.jsonl", 123, "home_url"),
@@ -45,7 +47,7 @@ def test_all_23_jsonl_datasets_valid():
         ("bluecollar_lead_search_tools.jsonl", 12, "url"),
         ("software_pricing.jsonl", 75, "url"),
         ("state_contractor_boards_50.jsonl", 52, "url"),
-        ("portal_recipes_index.jsonl", 61, "target_url"),
+        ("portal_recipes_index.jsonl", 83, "target_url"),
         ("gov_portals.jsonl", 12, "url"),
         ("price_indexes.jsonl", 6, "url"),
         ("hidden_traps.jsonl", 22, "url"),
@@ -68,9 +70,9 @@ def test_all_23_jsonl_datasets_valid():
                 assert (ROOT / val).is_file(), f"{name}: missing file {val}"
 
 
-def test_all_61_deterministic_recipes_valid_and_anti_captcha_safe():
+def test_all_83_deterministic_recipes_valid_and_anti_captcha_safe():
     files = sorted((ROOT / "recipes").glob("*.json"))
-    assert len(files) == 61, f"expected 61 recipes, got {len(files)}"
+    assert len(files) == 83, f"expected 83 recipes, got {len(files)}"
     for fp in files:
         obj = json.loads(fp.read_text(encoding="utf-8"))
         assert obj["schema_version"] == "teleion.web_action_recipe.v1"

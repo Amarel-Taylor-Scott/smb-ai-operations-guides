@@ -1,10 +1,10 @@
-# Open Business Operations, Polyglot & 24-Language Search Swarm, Lawful Dork Workbench & 1,116 Grok Bot Templates
+# Open Business Operations, Polyglot & 24-Language Search Swarm, Zero-Key Utility APIs, Lawful Dorks & 1,116 Grok Bot Templates
 
-Full-spectrum open-source intelligence and operations repository: 123 empirically verified HTTP-200 global multilingual search engines and archives, 64 lawful multi-grammar search-operator and dork recipes, 1528 live-verified GitHub tools across 24 programming languages + 1,949 net-new business/directory/workflow repos, 56 flagship open-source systems mapped across 12 company functional units and 7 verticals, 8 live SEC EDGAR 10-K benchmarks, 40 common and esoteric blue-collar trades, 30 flagship copy-paste Grok Bot templates + 1,086 matrix blueprints, 5 grid-governed pure-stdlib CLIs, and 61 live HTTP-200 recipes.
+Full-spectrum open-source intelligence, data normalization, and business operations repository: 22 empirically verified zero-key data-standardization utility APIs (US Census single & 10k-batch address standardizer, FCC FIPS, UK Postcodes, France BAN, USGS elevation, NHTSA VIN/recalls, CMS NPI, Cloudflare DoH MX, ECB FX, Nager holidays, NWS/Open-Meteo/NOAA tides) + 14 self-hosted normalization GitHub systems (`libpostal`, `usaddress`, `valhalla`, `libphonenumber`, `splink`, `docling`, `gotenberg`, `Stirling-PDF`), 123 global multilingual search engines and archives, 64 lawful search-operator/dork recipes, 3,477 net-new live-verified GitHub repos (incl. 24 programming languages), 56 flagship corporate functional-unit systems, 8 live SEC EDGAR 10-K benchmarks, 40 common and esoteric blue-collar trades, 30 flagship copy-paste Grok Bot templates + 1,086 matrix blueprints, 6 grid-governed pure-stdlib CLIs, and 83 verified HTTP-200 recipes.
 
 Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (99 guides + 30 flagship Grok Bot templates + 1,086 matrix blueprints + 23 datasets + 61 live recipes + 5 grid-governed CLIs)
+## What is inside (101 guides + 30 flagship Grok Bot templates + 1,086 matrix blueprints + 25 datasets + 83 live recipes + 6 grid-governed CLIs)
 
 ### Global search engines, lawful dorks, 24 programming languages, Wayback & daily AI radars (`guides/radar/`)
 - [Breaking the Python/JS Bubble: 24 Programming Languages Across Live Open-Source GitHub Tools & Systems](guides/radar/24-programming-languages-github-tool-and-system-ecosystem.md)
@@ -158,15 +158,18 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
-### 5 Grid-governed pure-stdlib CLIs (`tools/`)
+### 6 Grid-governed pure-stdlib CLIs (`tools/`)
+- [`tools/data_utility_normalizer.py`](tools/data_utility_normalizer.py) + [`tools/data_utility_grid.json`](tools/data_utility_grid.json): US Census address standardizer/FIPS, USGS elevation, NHTSA VIN decoder, Cloudflare DoH MX, ECB FX, holidays, daylight, and CMS NPI lookup.
 - [`tools/dork_and_operator_workbench.py`](tools/dork_and_operator_workbench.py) + [`tools/dork_operator_grid.json`](tools/dork_operator_grid.json): compiles 64 lawful search-operator, Google/DDG dork, GitHub code-search, Wayback CDX, SoQL, CKAN, OpenAlex, and self-audit queries.
 - [`tools/polyglot_swarm.py`](tools/polyglot_swarm.py) + [`tools/diversity_swarm_grid.json`](tools/diversity_swarm_grid.json): multi-language, multi-locale, and controlled-chaos search diversity swarm with Shannon-entropy scoring across 123 verified global engines and archives.
 - [`tools/template_matrix_compiler.py`](tools/template_matrix_compiler.py) + [`tools/template_matrix_grid.json`](tools/template_matrix_grid.json): compiles and searches 1,086 domain-grounded Grok Bot prompt blueprints.
 - [`tools/entity_and_repo_scout.py`](tools/entity_and_repo_scout.py) + [`tools/entity_scout_grid.json`](tools/entity_scout_grid.json): queries GLEIF LEI, ProPublica IRS 990, FDIC banks, Launch HN startups, and GitHub repos live into Format-2 JSONL.
 - [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): queries 33 live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom, and marketing RSS feeds into Format-2 JSONL.
 
-### Deterministic web action & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
+### Data standardization, deterministic web action & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
 - [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
+- [22 Verified Zero-Key Data Standardization, US Census Address Geocoding & Utility APIs ($0)](guides/automation/free-data-standardization-address-geocoding-and-utility-apis.md)
+- [14 Self-Hosted Open-Source GitHub Systems for Address Parsing, Phone/Email Validation, CRM Deduplication & PDF/OCR](guides/automation/self-hosted-github-normalization-dedupe-ocr-and-pdf-systems.md)
 - [`recipes/austin_construction_permits_socrata.json`](recipes/austin_construction_permits_socrata.json): Austin Construction Permits Lead Query (Tier-0 Socrata JSON)
 - [`recipes/ca_cslb_license_prefill.json`](recipes/ca_cslb_license_prefill.json): California CSLB Contractor License Pre-Fill with Human CAPTCHA Checkpoint
 - [`recipes/chicago_building_permits_socrata.json`](recipes/chicago_building_permits_socrata.json): Chicago Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
@@ -227,11 +230,35 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`recipes/sf_building_permits_socrata.json`](recipes/sf_building_permits_socrata.json): San Francisco Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
 - [`recipes/tx_tdlr_license_search.json`](recipes/tx_tdlr_license_search.json): Texas TDLR Active HVAC and Electrical License Lookup (Tier-2 CSS + Tier-3 XPath)
 - [`recipes/ut_dopl_license_search.json`](recipes/ut_dopl_license_search.json): Utah DOPL Contractor and Trade License Search (Zero-CAPTCHA Tier-2 CSS + Tier-3 XPath)
+- [`recipes/util_cloudflare_doh_mx_spf.json`](recipes/util_cloudflare_doh_mx_spf.json): Cloudflare DNS-over-HTTPS (DoH) MX/SPF/DMARC Email Validation JSON API
+- [`recipes/util_cms_nppes_npi_registry.json`](recipes/util_cms_nppes_npi_registry.json): US CMS NPPES National Provider Identifier (NPI) Healthcare Registry API 2.1
+- [`recipes/util_fcc_latlon_to_fips.json`](recipes/util_fcc_latlon_to_fips.json): US FCC Coordinate-to-County FIPS & Census Block Area API
+- [`recipes/util_france_ban_address.json`](recipes/util_france_ban_address.json): France BAN (Base Adresse Nationale) Official Address Standardizer API
+- [`recipes/util_frankfurter_ecb_fx.json`](recipes/util_frankfurter_ecb_fx.json): Frankfurter ECB Official Daily & Historical FX Currency Conversion API
+- [`recipes/util_nager_public_holidays.json`](recipes/util_nager_public_holidays.json): Nager.Date 100+ Country Official Public Holidays JSON API
+- [`recipes/util_nhtsa_recalls_lookup.json`](recipes/util_nhtsa_recalls_lookup.json): US NHTSA Official Vehicle Safety Recalls Lookup API
+- [`recipes/util_nhtsa_vin_decoder.json`](recipes/util_nhtsa_vin_decoder.json): US NHTSA vPIC Official 17-Char Vehicle VIN Decoder API (Year/Make/Engine/GVWR)
+- [`recipes/util_noaa_tides_predictions.json`](recipes/util_noaa_tides_predictions.json): NOAA CO-OPS Official Tides & Currents API (Marine Dock & Seawall Ops)
+- [`recipes/util_nws_point_grid_weather.json`](recipes/util_nws_point_grid_weather.json): US NWS Coordinate-to-Hourly Weather Forecast Grid Endpoint
+- [`recipes/util_open_meteo_hourly_rain.json`](recipes/util_open_meteo_hourly_rain.json): Open-Meteo Free Hourly Rain/Wind/Temp Concrete & Roofing Weather API
+- [`recipes/util_photon_osm_autocomplete.json`](recipes/util_photon_osm_autocomplete.json): Komoot Photon OpenStreetMap Fast Address Autocomplete & Geocode API
+- [`recipes/util_rdap_verisign_domain.json`](recipes/util_rdap_verisign_domain.json): Verisign Official RDAP .com Domain Registration JSON API (WHOIS Successor)
+- [`recipes/util_sunrise_sunset_solar.json`](recipes/util_sunrise_sunset_solar.json): Sunrise-Sunset Official Solar Daylight Window JSON API (Field Crews)
+- [`recipes/util_timeapi_latlon_tz.json`](recipes/util_timeapi_latlon_tz.json): TimeAPI.io Coordinate-to-IANA-Timezone & Local Time API
+- [`recipes/util_treasury_fx_rates.json`](recipes/util_treasury_fx_rates.json): US Treasury Official Quarterly Currency Exchange Rates API
+- [`recipes/util_uk_postcodes_io.json`](recipes/util_uk_postcodes_io.json): UK Postcodes.io Official Postcode Standardizer & Geocode API
+- [`recipes/util_us_census_address_std.json`](recipes/util_us_census_address_std.json): US Census Bureau Single & 10k-Batch Address Standardizer & Geocoder
+- [`recipes/util_us_census_geographies.json`](recipes/util_us_census_geographies.json): US Census Bureau Address-to-Tract, Block & County FIPS Geographies API
+- [`recipes/util_usgs_epqs_elevation.json`](recipes/util_usgs_epqs_elevation.json): USGS National Map Elevation Point Query Service (Feet/Meters)
+- [`recipes/util_usgs_water_streamflow.json`](recipes/util_usgs_water_streamflow.json): USGS National Water Information System Live Streamflow & Flood API
+- [`recipes/util_zippopotam_postal.json`](recipes/util_zippopotam_postal.json): Zippopotam.us 60-Country Postal/ZIP Code Normalizer API
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
-### Structured machine-readable datasets (`data/`: 23 JSONL files)
+### Structured machine-readable datasets (`data/`: 25 JSONL files)
+- [`data/zero_key_utility_normalization_apis_22.jsonl`](data/zero_key_utility_normalization_apis_22.jsonl): 22 empirically verified HTTP-200 zero-key utility & standardization APIs (US Census address, FCC FIPS, NHTSA VIN, CMS NPI, Cloudflare DoH MX, ECB FX, holidays, daylight, weather, tides).
+- [`data/oss_normalization_utility_systems_14.jsonl`](data/oss_normalization_utility_systems_14.jsonl): 14 live-verified open-source GitHub normalization, deduplication, routing & PDF/OCR utility systems.
 - [`data/lawful_search_operators_and_dorks_64.jsonl`](data/lawful_search_operators_and_dorks_64.jsonl): 64 lawful search-operator, web dork, GitHub Code Search, Wayback CDX, SoQL, CKAN, scholarly, and self-audit query recipes.
-- [`data/github_24_programming_languages_swarm.jsonl`](data/github_24_programming_languages_swarm.jsonl): 1528 live-verified net-new GitHub tools and systems across 24 programming languages (Rust, Go, Zig, C, C++, Elixir, Erlang, Haskell, OCaml, Clojure, Scala, Julia, R, Fortran, Nim, Lua, PHP, Ruby, Kotlin, Swift, Dart, C#, Java, Shell).
+- [`data/github_24_programming_languages_swarm.jsonl`](data/github_24_programming_languages_swarm.jsonl): 1,528 live-verified net-new GitHub tools and systems across 24 programming languages.
 - [`data/global_search_engines_and_archives.jsonl`](data/global_search_engines_and_archives.jsonl): 123 empirically verified HTTP-200 global search engines, archives, multilingual Wikipedias, national open-data portals, and package registries.
 - [`data/github_directories_and_systems_swarm.jsonl`](data/github_directories_and_systems_swarm.jsonl): 1,949 net-new live-verified GitHub directories, prompt libraries, n8n workflows, systems, and multilingual tool repos.
 - [`data/grok_bot_template_library_1086.jsonl`](data/grok_bot_template_library_1086.jsonl): 1,086 scenario-grounded Grok Bot blueprints across 40 trades, 21 verticals, 17 functional units, and 8 entity archetypes.
@@ -248,7 +275,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 free local lead search tools.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor licensing boards.
-- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 61 verified live portal, Muse, pulse, and entity recipes.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 83 verified live portal, Muse, pulse, entity, and utility recipes.
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED price series.
 - [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 22 verified SMB pricing, card-rate, contract, and privacy traps.

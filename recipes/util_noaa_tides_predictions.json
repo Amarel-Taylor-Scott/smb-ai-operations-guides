@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_noaa_tides_predictions",
+  "title": "NOAA CO-OPS Official Tides & Currents API (Marine Dock & Seawall Ops)",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=today&station=8771450&product=predictions&datum=MLLW&time_zone=lst_ldt&units=english&format=json",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=today&station=8771450&product=predictions&datum=MLLW&time_zone=lst_ldt&units=english&format=json",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "Paid marine tide-table feeds"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

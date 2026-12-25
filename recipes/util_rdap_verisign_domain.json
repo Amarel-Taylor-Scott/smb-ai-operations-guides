@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_rdap_verisign_domain",
+  "title": "Verisign Official RDAP .com Domain Registration JSON API (WHOIS Successor)",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://rdap.verisign.com/com/v1/domain/teleionlabs.com",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://rdap.verisign.com/com/v1/domain/teleionlabs.com",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "Paid WHOIS JSON API subscriptions"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

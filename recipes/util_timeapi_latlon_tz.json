@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_timeapi_latlon_tz",
+  "title": "TimeAPI.io Coordinate-to-IANA-Timezone & Local Time API",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://timeapi.io/api/time/current/coordinate?latitude=30.2672&longitude=-97.7431",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://timeapi.io/api/time/current/coordinate?latitude=30.2672&longitude=-97.7431",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "Google Time Zone API per-call fees"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

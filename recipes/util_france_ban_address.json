@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_france_ban_address",
+  "title": "France BAN (Base Adresse Nationale) Official Address Standardizer API",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://api-adresse.data.gouv.fr/search/?q=8+bd+du+port&limit=2",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://api-adresse.data.gouv.fr/search/?q=8+bd+du+port&limit=2",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "Paid French address autocomplete APIs"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

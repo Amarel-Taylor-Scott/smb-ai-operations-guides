@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_nhtsa_vin_decoder",
+  "title": "US NHTSA vPIC Official 17-Char Vehicle VIN Decoder API (Year/Make/Engine/GVWR)",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/1FTFW1E84NFA00001?format=json",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/1FTFW1E84NFA00001?format=json",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "Paid VIN-decoding APIs ($0.10-$0.50/VIN)"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

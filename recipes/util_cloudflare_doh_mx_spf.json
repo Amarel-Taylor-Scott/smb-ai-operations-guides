@@ -1,0 +1,34 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "util_cloudflare_doh_mx_spf",
+  "title": "Cloudflare DNS-over-HTTPS (DoH) MX/SPF/DMARC Email Validation JSON API",
+  "pulse_track": "data_utility",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://cloudflare-dns.com/dns-query?name=teleionlabs.com&type=MX",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://cloudflare-dns.com/dns-query?name=teleionlabs.com&type=MX",
+      "headers": {
+        "User-Agent": "TeleionDataUtilityNormalizer/1.0",
+        "Accept": "application/dns-json"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "replaces": "ZeroBounce / NeverBounce basic domain-MX checks"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

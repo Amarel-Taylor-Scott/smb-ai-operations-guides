@@ -1,0 +1,65 @@
+{
+  "schema_version": "teleion.data_utility_grid.v1",
+  "grid_id": "universal_data_utility_normalizer",
+  "description": "Configuration settings grid governing timeouts, byte caps, and zero-key official endpoints for address standardization, FIPS lookup, VIN decoding, DNS MX validation, FX rates, holidays, daylight windows, elevation, and NPI verification.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 12
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 8192,
+      "high": 262144,
+      "default": 65536
+    },
+    "max_list_items": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 50,
+      "default": 10
+    },
+    "default_year": {
+      "type": "integer_range",
+      "low": 2020,
+      "high": 2035,
+      "default": 2026
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    }
+  },
+  "constraints": [
+    "request_timeout_seconds < max_response_bytes"
+  ],
+  "operations": [
+    "census_address",
+    "fcc_fips",
+    "postal",
+    "elevation",
+    "vin_decode",
+    "dns_mx",
+    "fx",
+    "holidays",
+    "daylight",
+    "npi"
+  ],
+  "user_agent": "TeleionDataUtilityNormalizer/1.0 (+https://intel.teleionlabs.com)",
+  "endpoints": {
+    "census_address": "https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?address={address}&benchmark=Public_AR_Current&vintage=Current_Current&format=json",
+    "fcc_fips": "https://geo.fcc.gov/api/census/area?lat={lat}&lon={lon}&format=json",
+    "postal": "https://api.zippopotam.us/{country}/{code}",
+    "elevation": "https://epqs.nationalmap.gov/v1/json?x={lon}&y={lat}&units=Feet&wkid=4326",
+    "vin_decode": "https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/{vin}?format=json",
+    "dns_mx": "https://cloudflare-dns.com/dns-query?name={domain}&type=MX",
+    "fx": "https://api.frankfurter.app/latest?from={base}",
+    "holidays": "https://date.nager.at/api/v3/PublicHolidays/{year}/{country}",
+    "daylight": "https://api.sunrise-sunset.org/json?lat={lat}&lng={lon}&formatted=0",
+    "npi": "https://npiregistry.cms.hhs.gov/api/?version=2.1&city={city}&state={state}&limit={limit}"
+  }
+}
