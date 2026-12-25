@@ -8,11 +8,11 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_109_guides_and_34_templates_indexed_and_clean():
+def test_all_111_guides_and_35_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
     templates = sorted((ROOT / "templates").rglob("*.md"))
-    assert len(guides) == 109, f"expected 109 guides, found {len(guides)}"
-    assert len(templates) == 34, f"expected 34 Grok Bot templates, found {len(templates)}"
+    assert len(guides) == 111, f"expected 111 guides, found {len(guides)}"
+    assert len(templates) == 35, f"expected 35 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides + templates:
         rel = str(g.relative_to(ROOT))
@@ -25,8 +25,10 @@ def test_all_109_guides_and_34_templates_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_31_jsonl_datasets_valid():
+def test_all_33_jsonl_datasets_valid():
     specs = [
+        ("oss_xgraph_codegraph_docgraph_32.jsonl", 32, "url"),
+        ("github_hackathon_submissions_catalog.jsonl", 97, "url"),
         ("forensic_corroboration_apis_10.jsonl", 10, "probe_url"),
         ("oss_forensic_chronolocation_and_enf_20.jsonl", 20, "url"),
         ("oss_semantic_archive_and_kg_systems_18.jsonl", 18, "url"),
@@ -45,7 +47,7 @@ def test_all_31_jsonl_datasets_valid():
         ("entity_archetype_stacks_8.jsonl", 8, "archetype_id"),
         ("public_company_sec_benchmarks.jsonl", 8, "sec_url"),
         ("bluecollar_trades_catalog_40.jsonl", 40, "guide"),
-        ("grok_bot_templates.jsonl", 34, "file"),
+        ("grok_bot_templates.jsonl", 35, "file"),
         ("daily_ai_timeseries_cpu_feeds.jsonl", 22, "url"),
         ("marketing_creator_community_sources.jsonl", 15, "url"),
         ("timeseries_and_cpu_llm_reference_catalog.jsonl", 14, "url"),

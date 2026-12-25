@@ -1,0 +1,108 @@
+{
+  "schema_version": "teleion.connection_graph_grid.v1",
+  "grid_id": "universal_codegraph_docgraph_connection_discoverer",
+  "description": "Configuration settings grid governing pure-stdlib CodeGraph (AST imports/calls/symbols), DocGraph (wikilinks/markdown refs/shared concepts), and Cross-Graph (code-to-doc) connection discovery, hub/bridge/orphan detection, and Mermaid/Org-Brain export.",
+  "axes": {
+    "max_files": {
+      "type": "integer_range",
+      "low": 5,
+      "high": 2000,
+      "default": 200
+    },
+    "max_file_bytes": {
+      "type": "integer_range",
+      "low": 4096,
+      "high": 1048576,
+      "default": 262144
+    },
+    "min_term_len": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 12,
+      "default": 5
+    },
+    "top_terms_per_doc": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 40,
+      "default": 12
+    },
+    "min_shared_terms": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 15,
+      "default": 3
+    },
+    "top_hubs_limit": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 50,
+      "default": 10
+    },
+    "max_mermaid_edges": {
+      "type": "integer_range",
+      "low": 5,
+      "high": 200,
+      "default": 40
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    }
+  },
+  "constraints": [
+    "min_term_len < max_file_bytes",
+    "min_shared_terms <= top_terms_per_doc"
+  ],
+  "code_extensions": [
+    ".py"
+  ],
+  "doc_extensions": [
+    ".md",
+    ".txt"
+  ],
+  "stopwords": [
+    "about",
+    "after",
+    "again",
+    "against",
+    "between",
+    "could",
+    "every",
+    "first",
+    "found",
+    "https",
+    "index",
+    "local",
+    "other",
+    "public",
+    "readme",
+    "should",
+    "since",
+    "small",
+    "source",
+    "table",
+    "their",
+    "there",
+    "these",
+    "thing",
+    "those",
+    "through",
+    "title",
+    "tools",
+    "total",
+    "under",
+    "using",
+    "value",
+    "verified",
+    "where",
+    "which",
+    "while",
+    "without",
+    "would",
+    "guides",
+    "jsonl"
+  ]
+}
