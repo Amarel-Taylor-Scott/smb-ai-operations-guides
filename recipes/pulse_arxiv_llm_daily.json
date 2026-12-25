@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_arxiv_llm_daily",
+  "title": "arXiv Daily cs.CL and cs.AI Preprints API (Zero-Key Atom)",
+  "pulse_track": "daily_llm",
+  "feed_format": "atom_xml",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL+OR+cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.CL+OR+cat:cs.AI&sortBy=submittedDate&sortOrder=descending&max_results=5",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "atom_xml",
+    "fields": [
+      "title",
+      "id",
+      "published",
+      "summary"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

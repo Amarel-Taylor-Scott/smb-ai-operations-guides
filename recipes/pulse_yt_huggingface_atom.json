@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_yt_huggingface_atom",
+  "title": "YouTube Channel Atom Feed: Hugging Face Official Video Releases",
+  "pulse_track": "marketing_creators",
+  "feed_format": "atom_xml",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "atom_xml",
+    "fields": [
+      "title",
+      "link",
+      "published",
+      "yt:videoId"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

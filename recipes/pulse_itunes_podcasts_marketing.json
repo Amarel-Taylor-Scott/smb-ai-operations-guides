@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_itunes_podcasts_marketing",
+  "title": "iTunes Public Podcast Directory API: Marketing & Small Business Shows",
+  "pulse_track": "marketing_creators",
+  "feed_format": "json_api",
+  "cadence": "weekly",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://itunes.apple.com/search?term=marketing+small+business&media=podcast&limit=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://itunes.apple.com/search?term=marketing+small+business&media=podcast&limit=5",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "results[].collectionName",
+      "results[].artistName",
+      "results[].feedUrl",
+      "results[].trackCount"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

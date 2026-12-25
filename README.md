@@ -1,10 +1,22 @@
-# Small Business & Blue-Collar AI Operations Guides + Grok Bot Templates
+# Small Business, Common & Esoteric Blue-Collar Trades, Daily AI/Time-Series/CPU-LLM Radar & 24 Grok Bot Templates
 
-On-the-ground blue-collar field playbooks, 16 copy-paste Grok Bot templates, zero-broker lead search tools, Muse real-time social/weather/regulatory/permit intelligence workflows, 75 verified 2026 SMB software pricing benchmarks, official US contractor license portals across all 50 states, hidden fee traps, break-even decision crossovers, and 22 empirically verified deterministic portal & API recipes.
+On-the-ground playbooks across 40 common, heavy-civil, and esoteric blue-collar trades (septic, HVAC, gravel/aggregate hauling, concrete, excavation, hydrovac, well drilling, asphalt/sealcoating, foundation/chimney, garage doors/fencing/epoxy, NFPA-96 hood cleaning, backflow testing, roll-off dumpsters, mobile welding, radon, marine/seawall, solar O&M), 24 copy-paste Grok Bot templates, daily zero-key time-series/LLM/CPU-GGUF/benchmark release radars, privacy-safe creator, marketing space & FB-group/community intelligence playbooks, 75 verified 2026 SMB software pricing benchmarks, official US contractor license portals across all 50 states, hidden fee traps, decision crossovers, a grid-governed pure-stdlib daily pulse collector CLI, and 55 empirically verified live portal & API recipes.
 
-All prices, portals, DOM locators, Atom feeds, and open-data API fields were verified on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
+All prices, portals, DOM locators, Atom/RSS feeds, and open-data API fields were verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (69 guides + 16 copy-paste Grok Bot templates + 10 structured datasets + 22 live recipes)
+## What is inside (85 guides + 24 copy-paste Grok Bot templates + 14 structured datasets + 55 live recipes + 1 pulse collector CLI)
+
+### Common, heavy-civil & esoteric blue-collar trade playbooks (`guides/trades/`)
+- [Asphalt Paving, Commercial Sealcoating, Parking-Lot Striping & Poly-Foam Concrete Lifting Playbook](guides/trades/asphalt-paving-sealcoating-striping-and-concrete-lifting.md)
+- [Concrete Flatwork, Driveways, Patios, Slabs & Ready-Mix Operations Playbook](guides/trades/concrete-flatwork-stamped-slabs-and-ready-mix-ops.md)
+- [The 25+ Esoteric & High-Margin Blue-Collar Trades AI Playbook (Low Competition, High Retention)](guides/trades/esoteric-high-margin-specialty-trades-directory.md)
+- [Excavation, Trenching, Land Clearing, Forestry Mulching & Hydrovac Daylighting Playbook](guides/trades/excavation-trenching-land-clearing-and-hydrovac-ops.md)
+- [Foundation Repair, Crawlspace Waterproofing, Chimney Sweeping & Masonry Operations Playbook](guides/trades/foundation-repair-crawlspace-waterproofing-and-chimney-masonry.md)
+- [Overhead Garage Doors, Fencing, Automated Gates & Polyaspartic/Epoxy Floor Operations Playbook](guides/trades/garage-doors-fencing-gates-and-epoxy-coatings-ops.md)
+- [Gravel, Aggregate Hauling, Driveway Grading & Dump-Truck Operations Playbook](guides/trades/gravel-aggregate-hauling-driveway-grading-and-dump-trucks.md)
+- [HVAC Deep Field Operations: Flat-Rate Pricing, Shoulder-Season Fills & Commercial RTU Contracts](guides/trades/hvac-deep-field-ops-flat-rate-and-seasonal-dispatch.md)
+- [Septic Tank Pumping, Grease Traps, Real-Estate Inspections & Drainfield Operations Playbook](guides/trades/septic-pumping-inspection-and-drainfield-ops.md)
+- [Water Well Drilling, Submersible Pump Pulling & Water Treatment Operations Playbook](guides/trades/well-drilling-pump-service-and-water-treatment-ops.md)
 
 ### Blue-collar field playbooks, prospecting & replacing manual ops (`guides/bluecollar/`)
 - [30-Day No-Chaos Plan: Replacing Manual Blue-Collar Operations with AI Agents](guides/bluecollar/bluecollar-ai-agent-rollout-30-day-no-chaos-plan.md)
@@ -18,7 +30,7 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [Truck-Cab Phone-Only AI Workflows: Voice Memos, Receipts, Photos, and Site Change Orders](guides/bluecollar/bluecollar-truck-cab-voice-and-photo-workflows.md)
 - [Blue-Collar On-the-Ground AI Field Handbook (Zero Coding, Phone-First)](guides/bluecollar/bluecollar-zero-tech-ai-field-handbook.md)
 
-### 16 Copy-paste Grok Bot / AI assistant templates (`templates/grok-bots/`)
+### 24 Copy-paste Grok Bot / AI assistant templates (`templates/grok-bots/`)
 - [Grok Bot Template #1: Instant Missed-Call Textback, Emergency Triage & Intake (EN + ES)](templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md)
 - [Grok Bot Template #2: Truck-Cab Voice Memo to Good / Better / Best Written Estimate](templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md)
 - [Grok Bot Template #3: Dead-Estimate & Past-Customer Revival Machine (Zero Ad Spend)](templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md)
@@ -35,6 +47,24 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [Grok Bot Template #14: Handyman & Remodel Scope-Creep Written Change-Order Shield](templates/grok-bots/grok-bot-14-handyman-remodel-scope-creep-change-order-shield.md)
 - [Grok Bot Template #15: Zero-Tech Local Prospecting Pack (5-Around Neighbors, Realtors & GBP Posts)](templates/grok-bots/grok-bot-15-zero-tech-smb-prospecting-5around-and-realtor-pack.md)
 - [Grok Bot Template #16: Field Tech Pre-Departure Closeout QA & Callback Preventer](templates/grok-bots/grok-bot-16-field-tech-troubleshooting-and-callback-preventer.md)
+- [Grok Bot Template #17: Privacy-Safe Facebook Group & Community Pain-Point Miner](templates/grok-bots/grok-bot-17-facebook-group-and-community-pain-point-miner.md)
+- [Grok Bot Template #18: Influencer, Podcast & Marketing Creator Signal Tracker (Fair-Use)](templates/grok-bots/grok-bot-18-influencer-creator-signal-and-content-angle-tracker.md)
+- [Grok Bot Template #19: Daily AI, Time-Series, Benchmark & CPU-LLM Release Analyst](templates/grok-bots/grok-bot-19-daily-ai-timeseries-and-cpu-llm-release-analyst.md)
+- [Grok Bot Template #20: Marketing Space Competitor Offer, Guarantee & Ad-Hook Matrix](templates/grok-bots/grok-bot-20-marketing-space-competitor-offer-and-ad-hook-matrix.md)
+- [Grok Bot Template #21: Gravel, Aggregate, Concrete & Excavation Yardage & Haul Estimator](templates/grok-bots/grok-bot-21-gravel-concrete-and-excavation-yardage-estimator.md)
+- [Grok Bot Template #22: Recurring Compliance & Maintenance Re-Booker (Septic, Well, Backflow, NFPA-96, Chimney)](templates/grok-bots/grok-bot-22-septic-well-and-backflow-recurring-reminder-bot.md)
+- [Grok Bot Template #23: Universal Common & Esoteric Trade B2B Prospecting & AI Operations Builder](templates/grok-bots/grok-bot-23-esoteric-specialty-trade-b2b-prospecting-generator.md)
+- [Grok Bot Template #24: 811 Utility-Locate Verification & Heavy-Equipment Dispatch Sheet (EN/ES)](templates/grok-bots/grok-bot-24-811-utility-locate-and-heavy-equipment-dispatch-sheet.md)
+
+### Daily time-series, new LLMs, benchmarks & CPU-LLM radars (`guides/radar/`)
+- [Daily CPU LLMs, GGUF Quantization, ONNX, and Edge Inference Radar](guides/radar/daily-cpu-llms-gguf-quantization-and-edge-radar.md)
+- [Daily New LLMs, Papers, Benchmarks, Situations, and Trending GitHub Repos Radar](guides/radar/daily-new-llms-benchmarks-and-situations-radar.md)
+- [Daily Time-Series Foundation Models, Classical Baselines, and Benchmarks Radar](guides/radar/daily-time-series-models-and-benchmarks-radar.md)
+
+### Privacy-safe influencers, marketing space & FB-group/community intelligence (`guides/communities/`)
+- [Cross-Industry Marketing Space, Creator Angle, and Offer Matrix Playbook](guides/communities/cross-industry-creator-and-marketing-offer-matrix.md)
+- [Influencers, Industry Creators, Podcasts, and Marketing Space Intelligence Radar](guides/communities/influencers-creators-and-marketing-space-radar.md)
+- [Privacy-Safe Facebook Groups, Niche Trade Forums, and Community Intelligence Playbook](guides/communities/privacy-safe-facebook-groups-and-community-intelligence.md)
 
 ### Muse real-time social, weather, regulatory & market intelligence (`guides/muse/`)
 - [Muse Daily Federal Register Compliance Radar for Small Businesses (OSHA, EPA, FMCSA, SBA)](guides/muse/muse-federal-register-compliance-radar.md)
@@ -104,7 +134,10 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
-### Deterministic web action & real-time API recipes (`guides/automation/` & `recipes/`)
+### Grid-governed daily pulse collector CLI (`tools/`)
+- [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): pure-stdlib collector querying live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom, and marketing RSS feeds into Format-2 JSONL bit drafts.
+
+### Deterministic web action & live daily API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
 - [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
 - [`recipes/austin_construction_permits_socrata.json`](recipes/austin_construction_permits_socrata.json): Austin Construction Permits Lead Query (Tier-0 Socrata JSON)
 - [`recipes/ca_cslb_license_prefill.json`](recipes/ca_cslb_license_prefill.json): California CSLB Contractor License Pre-Fill with Human CAPTCHA Checkpoint
@@ -123,6 +156,39 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [`recipes/ny_new_business_filings_socrata.json`](recipes/ny_new_business_filings_socrata.json): New York State Active Corporations & New Business Filings (Tier-0 Socrata JSON)
 - [`recipes/nyc_building_permits_socrata.json`](recipes/nyc_building_permits_socrata.json): NYC Open Data Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
 - [`recipes/or_ccb_license_prefill.json`](recipes/or_ccb_license_prefill.json): Oregon CCB Active Contractor License Pre-Fill with Human CAPTCHA Checkpoint
+- [`recipes/pulse_ahrefs_blog_rss.json`](recipes/pulse_ahrefs_blog_rss.json): Ahrefs SEO & Content Marketing Blog Public RSS Feed
+- [`recipes/pulse_arxiv_llm_daily.json`](recipes/pulse_arxiv_llm_daily.json): arXiv Daily cs.CL and cs.AI Preprints API (Zero-Key Atom)
+- [`recipes/pulse_arxiv_timeseries_daily.json`](recipes/pulse_arxiv_timeseries_daily.json): arXiv Daily Time-Series Papers API (cs.LG, Zero-Key Atom)
+- [`recipes/pulse_copyblogger_rss.json`](recipes/pulse_copyblogger_rss.json): Copyblogger Direct-Response & Content Strategy Public RSS Feed
+- [`recipes/pulse_gh_chronos_releases.json`](recipes/pulse_gh_chronos_releases.json): Amazon Science Chronos Forecasting GitHub Releases Atom
+- [`recipes/pulse_gh_gifteval_repo.json`](recipes/pulse_gh_gifteval_repo.json): Salesforce GIFT-Eval Time-Series Benchmark GitHub Repo API
+- [`recipes/pulse_gh_inspect_ai_releases.json`](recipes/pulse_gh_inspect_ai_releases.json): UK AISI inspect_ai Agent & Safety Eval Releases Atom
+- [`recipes/pulse_gh_llamacpp_releases.json`](recipes/pulse_gh_llamacpp_releases.json): ggml-org/llama.cpp Daily CPU & Quantized LLM Releases Atom
+- [`recipes/pulse_gh_lm_eval_harness_releases.json`](recipes/pulse_gh_lm_eval_harness_releases.json): EleutherAI lm-evaluation-harness GitHub Releases Atom
+- [`recipes/pulse_gh_neuralforecast_releases.json`](recipes/pulse_gh_neuralforecast_releases.json): Nixtla NeuralForecast (NHITS/PatchTST/TFT) GitHub Releases Atom
+- [`recipes/pulse_gh_ollama_releases.json`](recipes/pulse_gh_ollama_releases.json): Ollama Local CPU/GPU LLM Runner GitHub Releases Atom
+- [`recipes/pulse_gh_statsforecast_releases.json`](recipes/pulse_gh_statsforecast_releases.json): Nixtla StatsForecast (CPU AutoARIMA/AutoETS/AutoTheta) Releases Atom
+- [`recipes/pulse_gh_swebench_releases.json`](recipes/pulse_gh_swebench_releases.json): SWE-bench Software Engineering Benchmark GitHub Releases Atom
+- [`recipes/pulse_gh_tabpfn_releases.json`](recipes/pulse_gh_tabpfn_releases.json): PriorLabs TabPFN Foundation Model GitHub Releases Atom
+- [`recipes/pulse_gh_timesfm_releases.json`](recipes/pulse_gh_timesfm_releases.json): Google Research TimesFM GitHub Releases Atom
+- [`recipes/pulse_gh_trending_llm_repos.json`](recipes/pulse_gh_trending_llm_repos.json): GitHub Live Recently-Updated LLM Repositories Search API
+- [`recipes/pulse_gh_vllm_releases.json`](recipes/pulse_gh_vllm_releases.json): vLLM Inference Engine GitHub Releases Atom
+- [`recipes/pulse_gh_whispercpp_releases.json`](recipes/pulse_gh_whispercpp_releases.json): ggml-org/whisper.cpp Pure-C++ CPU Speech-to-Text Releases Atom
+- [`recipes/pulse_hf_blog_rss.json`](recipes/pulse_hf_blog_rss.json): Hugging Face Engineering & Research Blog RSS Feed
+- [`recipes/pulse_hf_daily_papers.json`](recipes/pulse_hf_daily_papers.json): Hugging Face Daily AI & LLM Papers API (Zero-Key JSON)
+- [`recipes/pulse_hf_gguf_trending.json`](recipes/pulse_hf_gguf_trending.json): Hugging Face Trending CPU-Ready GGUF Quantized Models API
+- [`recipes/pulse_hf_onnx_trending.json`](recipes/pulse_hf_onnx_trending.json): Hugging Face Trending ONNX Edge & CPU Models API
+- [`recipes/pulse_hf_timeseries_models.json`](recipes/pulse_hf_timeseries_models.json): Hugging Face Hub Time-Series Forecasting Models API (Zero-Key JSON)
+- [`recipes/pulse_hf_trending_datasets.json`](recipes/pulse_hf_trending_datasets.json): Hugging Face Trending Benchmark & Eval Datasets API (Zero-Key JSON)
+- [`recipes/pulse_hf_trending_textgen.json`](recipes/pulse_hf_trending_textgen.json): Hugging Face Trending New Text-Generation LLMs API (Zero-Key JSON)
+- [`recipes/pulse_hubspot_marketing_rss.json`](recipes/pulse_hubspot_marketing_rss.json): HubSpot Marketing Blog Public RSS Feed
+- [`recipes/pulse_itunes_podcasts_ai.json`](recipes/pulse_itunes_podcasts_ai.json): iTunes Public Podcast Directory API: AI & LLM Creator Shows
+- [`recipes/pulse_itunes_podcasts_marketing.json`](recipes/pulse_itunes_podcasts_marketing.json): iTunes Public Podcast Directory API: Marketing & Small Business Shows
+- [`recipes/pulse_itunes_podcasts_trades.json`](recipes/pulse_itunes_podcasts_trades.json): iTunes Public Podcast Directory API: Blue-Collar & Contractor Business Shows
+- [`recipes/pulse_lobsters_ai_rss.json`](recipes/pulse_lobsters_ai_rss.json): Lobste.rs AI Engineering Community Public RSS Feed
+- [`recipes/pulse_socialmediaexaminer_rss.json`](recipes/pulse_socialmediaexaminer_rss.json): Social Media Examiner Public Marketing RSS Feed
+- [`recipes/pulse_yt_google_devs_atom.json`](recipes/pulse_yt_google_devs_atom.json): YouTube Channel Atom Feed: Google for Developers Video Releases
+- [`recipes/pulse_yt_huggingface_atom.json`](recipes/pulse_yt_huggingface_atom.json): YouTube Channel Atom Feed: Hugging Face Official Video Releases
 - [`recipes/seattle_building_permits_socrata.json`](recipes/seattle_building_permits_socrata.json): Seattle Building Permits Lead Query (Tier-0 Socrata JSON)
 - [`recipes/sf_building_permits_socrata.json`](recipes/sf_building_permits_socrata.json): San Francisco Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
 - [`recipes/tx_tdlr_license_search.json`](recipes/tx_tdlr_license_search.json): Texas TDLR Active HVAC and Electrical License Lookup (Tier-2 CSS + Tier-3 XPath)
@@ -130,12 +196,16 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
 ### Structured machine-readable datasets (`data/`)
-- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 16 ready-to-paste Grok Bot templates for trades and local service shops.
+- [`data/bluecollar_trades_catalog_40.jsonl`](data/bluecollar_trades_catalog_40.jsonl): 40 common, heavy-civil, and high-margin esoteric blue-collar trades with ticket math, recurring hooks, free lead sources, and Grok Bot mappings.
+- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 24 ready-to-paste Grok Bot templates across trades, daily AI radar, marketing, and privacy-safe community mining.
+- [`data/daily_ai_timeseries_cpu_feeds.jsonl`](data/daily_ai_timeseries_cpu_feeds.jsonl): 22 empirically verified zero-key daily API/Atom feeds for time-series models, new LLMs, benchmarks, and CPU GGUF releases.
+- [`data/marketing_creator_community_sources.jsonl`](data/marketing_creator_community_sources.jsonl): 15 verified marketing RSS, YouTube Atom, iTunes industry podcast APIs, and zero-PII FB-group/community workflows.
+- [`data/timeseries_and_cpu_llm_reference_catalog.jsonl`](data/timeseries_and_cpu_llm_reference_catalog.jsonl): 14 open time-series models, benchmarks, and CPU/edge LLM engines compared.
 - [`data/bluecollar_manual_to_ai_map.jsonl`](data/bluecollar_manual_to_ai_map.jsonl): 10 manual office chores mapped to concrete AI agent replacements and hours saved.
 - [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 zero/low-cost local lead & prospecting workflows replacing paid lead brokers.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor/trade licensing portals (all 50 states, DC, PR).
-- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 22 empirically verified deterministic public-portal and real-time Muse feed recipes.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 55 empirically verified deterministic public-portal, Muse, and daily pulse recipes.
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED fuel, lumber, and copper price series.
 - [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 22 verified SMB pricing, card-rate, contract, and privacy traps.
@@ -143,7 +213,7 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 
 ### Machine graph feed & quality gates
 - [`llms.txt`](llms.txt) and [`graph/items.jsonl`](graph/items.jsonl) index the repository for AI assistants and Org Brain instances.
-- `.github/workflows/safety-gate.yml` enforces secret, local-path, invisible-Unicode, recipe-schema, and unit-test checks on every commit and PR.
+- `.github/workflows/safety-gate.yml` enforces secret, local-path, invisible-Unicode, recipe-schema, AST zero-magic-literal, and unit-test checks on every commit and PR.
 
 ## Attribution, Corrections, and Licence
 

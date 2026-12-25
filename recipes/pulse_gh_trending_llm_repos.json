@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_gh_trending_llm_repos",
+  "title": "GitHub Live Recently-Updated LLM Repositories Search API",
+  "pulse_track": "daily_llm",
+  "feed_format": "json_api",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://api.github.com/search/repositories?q=topic:llm&sort=updated&order=desc&per_page=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://api.github.com/search/repositories?q=topic:llm&sort=updated&order=desc&per_page=5",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "items[].full_name",
+      "items[].description",
+      "items[].stargazers_count",
+      "items[].html_url"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

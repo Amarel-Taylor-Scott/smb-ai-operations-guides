@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_gh_inspect_ai_releases",
+  "title": "UK AISI inspect_ai Agent & Safety Eval Releases Atom",
+  "pulse_track": "daily_llm",
+  "feed_format": "atom_xml",
+  "cadence": "per_release",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases.atom",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases.atom",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "atom_xml",
+    "fields": [
+      "title",
+      "id",
+      "updated",
+      "link"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

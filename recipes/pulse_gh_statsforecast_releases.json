@@ -1,0 +1,39 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_gh_statsforecast_releases",
+  "title": "Nixtla StatsForecast (CPU AutoARIMA/AutoETS/AutoTheta) Releases Atom",
+  "pulse_track": "timeseries",
+  "feed_format": "atom_xml",
+  "cadence": "per_release",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://github.com/Nixtla/statsforecast/releases.atom",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://github.com/Nixtla/statsforecast/releases.atom",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "atom_xml",
+    "fields": [
+      "title",
+      "id",
+      "updated",
+      "link",
+      "content"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

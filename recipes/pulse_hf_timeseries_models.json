@@ -1,0 +1,39 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "pulse_hf_timeseries_models",
+  "title": "Hugging Face Hub Time-Series Forecasting Models API (Zero-Key JSON)",
+  "pulse_track": "timeseries",
+  "feed_format": "json_api",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://huggingface.co/api/models?pipeline_tag=time-series-forecasting&sort=downloads&direction=-1&limit=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://huggingface.co/api/models?pipeline_tag=time-series-forecasting&sort=downloads&direction=-1&limit=5",
+      "headers": {
+        "User-Agent": "teleion-feed-pulse-collector/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "id",
+      "downloads",
+      "likes",
+      "tags",
+      "lastModified"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

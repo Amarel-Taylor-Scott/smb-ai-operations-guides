@@ -1,0 +1,76 @@
+{
+  "schema_version": "teleion.feed_pulse_grid.v1",
+  "grid_id": "universal_feed_pulse_collector",
+  "description": "Configuration settings grid governing timeouts, byte budgets, item limits, and output formatting for universal public feed pulse collection.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 12
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 16384,
+      "high": 524288,
+      "default": 163840
+    },
+    "max_items_per_feed": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 25,
+      "default": 3
+    },
+    "max_title_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 136
+    },
+    "max_text_chars": {
+      "type": "integer_range",
+      "low": 180,
+      "high": 1200,
+      "default": 640
+    },
+    "max_short_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 132
+    },
+    "default_confidence_level": {
+      "type": "integer_range",
+      "low": 50,
+      "high": 95,
+      "default": 85
+    },
+    "max_worker_threads": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 16,
+      "default": 6
+    }
+  },
+  "constraints": [
+    "max_short_chars <= max_title_chars",
+    "max_title_chars < max_text_chars"
+  ],
+  "tracks": [
+    "timeseries",
+    "daily_llm",
+    "cpu_llm",
+    "marketing_creators"
+  ],
+  "user_agent": "teleion-feed-pulse-collector/1.0 (+https://intel.teleionlabs.com)",
+  "blocked_private_hosts": [
+    "facebook.com",
+    "x.com",
+    "twitter.com",
+    "linkedin.com",
+    "instagram.com",
+    "tiktok.com",
+    "discord.com",
+    "t.me"
+  ]
+}
