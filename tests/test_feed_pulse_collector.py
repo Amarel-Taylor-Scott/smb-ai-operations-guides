@@ -42,8 +42,8 @@ def test_collector_grid_and_parsers_unit():
     assert not mod.is_allowed_public_url("https://www.facebook.com/groups/example", grid["blocked_private_hosts"])
     assert not mod.is_allowed_public_url("https://x.com/someone", grid["blocked_private_hosts"])
 
-    sanitized = mod.sanitize_public_text("Contact test@example.com or @userhandle — hello", grid["max_text_chars"])
-    assert "@" not in sanitized and "\u2014" not in sanitized
+    sanitized = mod.sanitize_public_text("Contact test@example.com or @userhandle \u200b\u2014 hello", grid["max_text_chars"], grid["invisible_unicode_ranges"])
+    assert "@" not in sanitized and "\u2014" not in sanitized and "\u200b" not in sanitized
 
     xml_sample = b"""<?xml version="1.0"?><feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Chronos v2.0</title><link href="https://github.com/amazon-science/chronos-forecasting/releases/tag/v2.0"/><summary>Fast CPU update.</summary></entry></feed>"""
     parsed = mod.parse_xml_feed(xml_sample, 2, grid)

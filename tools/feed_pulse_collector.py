@@ -39,6 +39,7 @@ def load_grid(grid_path: Path) -> dict:
     resolved["tracks"] = list(raw["tracks"])
     resolved["user_agent"] = str(raw["user_agent"])
     resolved["blocked_private_hosts"] = set(raw["blocked_private_hosts"])
+    resolved["invisible_unicode_ranges"] = [tuple(r) for r in raw["invisible_unicode_ranges"]]
     resolved["axes"] = axes
     return resolved
 
@@ -54,8 +55,10 @@ def clamp_axis(grid: dict, axis_name: str, value: int) -> int:
     return value
 
 
-def sanitize_public_text(text: str, max_chars: int) -> str:
+def sanitize_public_text(text: str, max_chars: int, invis_ranges=None) -> str:
     clean = html.unescape(str(text or ""))
+    if invis_ranges:
+        clean = "".join(ch for ch in clean if not any(lo <= ord(ch) <= hi for lo, hi in invis_ranges))
     clean = TAG_RE.sub(" ", clean)
     clean = EMAIL_RE.sub("[redacted-email]", clean)
     clean = HANDLE_RE.sub("[handle]", clean)
@@ -107,11 +110,12 @@ def parse_xml_feed(body: bytes, max_items: int, grid: dict) -> list:
             elif cname in ("published", "updated", "pubDate") and not published:
                 published = "".join(child.itertext())
         if title and link:
+            invis = grid["invisible_unicode_ranges"]
             items.append({
-                "title": sanitize_public_text(title, title_cap),
+                "title": sanitize_public_text(title, title_cap, invis),
                 "link": link.strip(),
-                "summary": sanitize_public_text(summary or title, text_cap),
-                "published": sanitize_public_text(published, title_cap),
+                "summary": sanitize_public_text(summary or title, text_cap, invis),
+                "published": sanitize_public_text(published, title_cap, invis),
             })
         if len(items) >= max_items:
             break
@@ -161,10 +165,11 @@ def parse_json_feed(body: bytes, source_url: str, max_items: int, grid: dict) ->
             link = prefix + mid
             summary = f"Public Hugging Face resource {mid} (likes: {rec.get('likes', 0)}, downloads: {rec.get('downloads', 0)})."
         if title and link:
+            invis = grid["invisible_unicode_ranges"]
             items.append({
-                "title": sanitize_public_text(title, title_cap),
+                "title": sanitize_public_text(title, title_cap, invis),
                 "link": link.strip(),
-                "summary": sanitize_public_text(summary or title, text_cap),
+                "summary": sanitize_public_text(summary or title, text_cap, invis),
                 "published": "",
             })
         if len(items) >= max_items:
