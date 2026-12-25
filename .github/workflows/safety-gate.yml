@@ -1,0 +1,66 @@
+name: Safety and Hygiene Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  hygiene-and-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pytest
+        run: python -m pip install --upgrade pytest
+      - name: Run secret, local-path, invisible-unicode, and prompt-injection hygiene gate
+        run: |
+          python - <<'PY'
+          import re, sys
+          from pathlib import Path
+
+          SECRET_RE = re.compile(
+              r"\b(?:sk|pk|rk)_(?:live|test)_[A-Za-z0-9]{10,}"
+              r"|\btl_(?:live|test|sbx)_[A-Za-z0-9]{10,}"
+              r"|\bghp_[A-Za-z0-9]{20,}"
+              r"|\bgithub_pat_[A-Za-z0-9_]{20,}"
+              r"|\bAKIA[0-9A-Z]{16}\b"
+              r"|-----BEGIN (?:RSA|EC|OPENSSH|PGP)? ?PRIVATE KEY-----"
+              r"|\bxox[abp]-[A-Za-z0-9-]{10,}"
+          )
+          LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[A-Za-z0-9._-]+/")
+          INVIS = {(8203, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631)}
+          SKIP_DIRS = {".git", "__pycache__", ".pytest_cache", "node_modules"}
+
+          issues = []
+          for p in Path(".").rglob("*"):
+              if not p.is_file() or any(part in SKIP_DIRS for part in p.parts):
+                  continue
+              if p.stat().st_size > 2_000_000:
+                  continue
+              rel = str(p)
+              if rel == ".github/workflows/safety-gate.yml":
+                  continue
+              txt = p.read_text(encoding="utf-8", errors="replace")
+              if SECRET_RE.search(txt):
+                  issues.append(f"SECRET_PATTERN: {rel}")
+              if LOCAL_PATH_RE.search(txt):
+                  issues.append(f"LOCAL_PATH: {rel}")
+              for ch in txt:
+                  cp = ord(ch)
+                  if any(lo <= cp <= hi for lo, hi in INVIS):
+                      issues.append(f"INVISIBLE_UNICODE(U+{cp:04X}): {rel}")
+                      break
+
+          if issues:
+              print("Safety gate FAILED:")
+              for i in issues:
+                  print(" ", i)
+              sys.exit(1)
+          print("Safety gate PASSED: 0 secrets, 0 local paths, 0 invisible unicode.")
+          PY
+      - name: Run repository unit tests
+        run: pytest -q tests

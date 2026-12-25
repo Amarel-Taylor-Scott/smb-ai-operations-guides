@@ -1,12 +1,12 @@
 # Small Business AI & Operations Guides
 
-Plain-English software pricing comparisons, day-1 AI bot checklists, official government license and grant portals, and weekly input-cost indexes built for small businesses, home-service trades, local clinics, restaurants, and small fleets.
+Plain-English software pricing comparisons, day-1 AI bot checklists, official US government license and grant portals across all 50 states, hidden contract-trap warnings, decision crossovers, and weekly input-cost indexes built for small businesses, trades, clinics, restaurants, shops, and small fleets.
 
-All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cites its official source URL so business owners and AI assistants can double-check current figures before acting.
+All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cites its official source URL; see [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (30 guides + 3 structured datasets)
+## What is inside (46 guides + 6 structured datasets)
 
-### Software pricing and cost benchmarks (`guides/pricing/`)
+### Core software pricing and cost benchmarks (`guides/pricing/`)
 - [AI Phone Answering and Receptionist Pricing for Service Businesses](guides/pricing/ai-phone-receptionist-service-businesses.md)
 - [Commercial Van, Truck, and Heavy Equipment Rental Rates Compared](guides/pricing/commercial-van-and-equipment-rental-rates.md)
 - [Construction Estimating and Job Costing Software Pricing for Contractors](guides/pricing/construction-estimating-and-job-costing.md)
@@ -22,6 +22,23 @@ All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cit
 - [Hourly Labor Rates and Service Call Benchmarks for Home Service Trades](guides/pricing/trades-hourly-labor-and-service-call-benchmarks.md)
 - [Trucking Dispatch and ELD Compliance Software Pricing for Small Fleets](guides/pricing/trucking-eld-and-fleet-dispatch.md)
 
+### 15 vertical SMB software & operations guides (`guides/verticals/`)
+- [Auto Repair Shop Management Software Pricing Compared (2026)](guides/verticals/auto-repair-shop-software-pricing.md)
+- [Bakery, Cottage-Food, and Food Truck POS and Drop Pre-Order Pricing (2026)](guides/verticals/bakery-and-food-truck-pos-and-preorders.md)
+- [Chiropractic, Physiotherapy, and Therapy Clinic Software Pricing: Jane App vs SimplePractice (2026)](guides/verticals/chiropractic-wellness-clinic-software.md)
+- [Commercial Janitorial Bidding and Crew Inspection Software Pricing (2026)](guides/verticals/commercial-janitorial-bidding-software.md)
+- [Daycare and Preschool Management Software Pricing: Brightwheel (2026)](guides/verticals/daycare-and-preschool-management-software.md)
+- [Dental Practice Management Software Pricing: Open Dental and Cloud Costs (2026)](guides/verticals/dental-practice-management-software.md)
+- [Fitness, Yoga, and Pilates Studio Software Pricing: Mindbody vs Momence (2026)](guides/verticals/fitness-yoga-pilates-studio-software.md)
+- [Moving Company Dispatch, Visual Calendar, and Estimating Software Guide (2026)](guides/verticals/moving-company-dispatch-and-estimating.md)
+- [Pest Control Route and Chemical Tracking Software Pricing: GorillaDesk vs FieldRoutes (2026)](guides/verticals/pest-control-route-software-pricing.md)
+- [Pool Service Route and Water Chemistry Software Pricing: Skimmer (2026)](guides/verticals/pool-service-route-software-pricing.md)
+- [Property Management Software Pricing Compared: Buildium vs AppFolio (2026)](guides/verticals/property-management-software-pricing.md)
+- [Retail and Boutique POS Software Pricing: Shopify POS vs Lightspeed Retail (2026)](guides/verticals/retail-boutique-pos-software-pricing.md)
+- [Small Law Firm, CPA Tax Practice, and Home-Health Agency Software Pricing (2026)](guides/verticals/small-law-cpa-and-home-health-software.md)
+- [Towing Dispatch and Impound Lot Software Pricing: Towbook (2026)](guides/verticals/towing-dispatch-software-pricing.md)
+- [Veterinary Practice Management Software (PIMS) Pricing: Shepherd vs ezyVet (2026)](guides/verticals/veterinary-practice-software-pricing.md)
+
 ### AI bot setup and trade checklists (`guides/checklists/`)
 - [Browser Automation Workflows for Small Business Back-Office Tasks](guides/checklists/browser-automation-back-office-workflows.md)
 - [Connecting ChatGPT and Claude to QuickBooks and Google Workspace](guides/checklists/connecting-chatgpt-claude-to-quickbooks-google-workspace.md)
@@ -34,7 +51,8 @@ All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cit
 - [MCP Connectors for Small Business Accounting and Scheduling Software](guides/checklists/smb-mcp-connectors-accounting-and-scheduling.md)
 - [Automated Weekly Competitor Price and Review Monitoring Workflow for SMBs](guides/checklists/weekly-competitor-price-review-and-backoffice-automation.md)
 
-### Official portals, grants, rules, and price indexes (`guides/portals/`)
+### Official portals, 50-state license boards, grants, rules, and price indexes (`guides/portals/`)
+- [All 50 US States (+ DC and PR) Official Contractor License Lookup Directory (2026)](guides/portals/all-50-states-contractor-license-directory.md)
 - [Commercial Building Permit and Bid Lead Portals for Local Contractors](guides/portals/public-building-permits-and-commercial-bids.md)
 - [SBA Loans, Rural Grants, and Local Small Business Rebate Programs](guides/portals/sba-loans-usda-reap-and-smb-rebates.md)
 - [Official State Contractor License Lookup Portals (US)](guides/portals/state-contractor-license-lookup-portals.md)
@@ -43,17 +61,19 @@ All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cit
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
 ### Structured machine-readable datasets (`data/`)
-- [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 26 verified SMB software pricing records across dispatch, booking, accounting, payroll, POS, ELD, estimating, and helpdesks.
-- [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 official state licensing, federal loan/grant, bid, and rebate lookup portals.
+- [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 58 verified 2026 SMB software pricing records across 22+ small business categories.
+- [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor/trade licensing lookup portals covering all 50 states, DC, and Puerto Rico.
+- [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate lookup portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED weekly/monthly fuel, lumber, and copper price series.
+- [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 16 verified pricing, card-rate, contract-lease, and compliance traps small businesses watch out for.
+- [`data/decision_crossovers.jsonl`](data/decision_crossovers.jsonl): 12 concrete "when to pick A vs B" software and rental crossover rules.
 
-### Machine graph feed
-- [`llms.txt`](llms.txt) and [`graph/items.jsonl`](graph/items.jsonl) provide a structured index so AI assistants and Org Brain instances can retrieve individual guides without downloading the full repository.
+### Machine graph feed & quality gates
+- [`llms.txt`](llms.txt) and [`graph/items.jsonl`](graph/items.jsonl) provide a structured index for AI assistants and Org Brain instances.
+- `.github/workflows/safety-gate.yml` runs automated secret, local-path, invisible-Unicode, and unit-test checks on every commit and PR.
 
-## Verification
+## Attribution, Corrections, and Licence
 
-Run `pytest -q` to verify every guide, JSONL table, URL format, and writing rule.
-
-## Licence
-
-MIT License. Published by Teleion Labs (2026-12-25).
+- Upstream credits and fair-use provenance: [`CREDITS.md`](CREDITS.md)
+- Corrections and 24-hour takedown/update policy: [`CORRECTIONS.md`](CORRECTIONS.md)
+- Licence: MIT License (Teleion Labs, 2026-12-25).
