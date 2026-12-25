@@ -37,8 +37,10 @@ def test_entity_scout_parsers_and_sanitizer():
 
     grid = mod.load_grid(GRID)
     assert grid["max_short_chars"] <= grid["max_title_chars"] < grid["max_text_chars"]
-    clean = mod.sanitize_text("Email a@b.com @user ​— ok", grid["max_text_chars"], grid["invisible_unicode_ranges"])
-    assert "@" not in clean and "​" not in clean and "—" not in clean
+    zwsp = chr(0x200B)
+    emdash = chr(0x2014)
+    clean = mod.sanitize_text(f"Email a@b.com @user {zwsp}{emdash} ok", grid["max_text_chars"], grid["invisible_unicode_ranges"])
+    assert "@" not in clean and zwsp not in clean and emdash not in clean
 
     gleif_sample = {"data": [{"id": "549300SAMPLELEI00001", "attributes": {"entity": {"legalName": {"name": "Example Corp"}, "jurisdiction": "US-DE", "status": "ACTIVE"}}}]}
     parsed = mod.parse_records("gleif", gleif_sample, grid, 3, "2026-12-25")
