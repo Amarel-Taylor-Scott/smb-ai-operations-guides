@@ -1,0 +1,148 @@
+{
+  "schema_version": "teleion.archive_distiller_grid.v1",
+  "grid_id": "universal_archive_semantic_distiller",
+  "description": "Configuration settings grid governing fail-closed PII scrubbing, restricted-path exclusion, grammar/relation triple extraction, concept co-occurrence linking, and Format-2 Org Brain bit distillation.",
+  "axes": {
+    "max_file_bytes": {
+      "type": "integer_range",
+      "low": 4096,
+      "high": 2097152,
+      "default": 262144
+    },
+    "max_files_per_run": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 5000,
+      "default": 250
+    },
+    "max_triples_per_doc": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 100,
+      "default": 15
+    },
+    "max_terms_per_doc": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 50,
+      "default": 12
+    },
+    "min_term_length": {
+      "type": "integer_range",
+      "low": 3,
+      "high": 12,
+      "default": 4
+    },
+    "min_edge_weight": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 20,
+      "default": 2
+    },
+    "summary_char_cap": {
+      "type": "integer_range",
+      "low": 120,
+      "high": 1000,
+      "default": 360
+    },
+    "doc_id_hash_len": {
+      "type": "integer_range",
+      "low": 8,
+      "high": 32,
+      "default": 12
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    }
+  },
+  "constraints": [
+    "min_term_length < summary_char_cap",
+    "max_terms_per_doc <= max_files_per_run"
+  ],
+  "allowed_extensions": [
+    ".md",
+    ".txt",
+    ".json",
+    ".jsonl",
+    ".csv"
+  ],
+  "restricted_path_tokens": [
+    "password",
+    "secret",
+    "encrypted",
+    "credential",
+    "token",
+    "bank",
+    "tax",
+    "ssn",
+    "personal",
+    "restricted",
+    "private_conversation",
+    "contacts",
+    "accounting",
+    "auth-and-tokens"
+  ],
+  "relation_verbs": [
+    "uses",
+    "replaces",
+    "connects to",
+    "produces",
+    "requires",
+    "validates",
+    "extracts",
+    "depends on",
+    "integrates with",
+    "governs"
+  ],
+  "stopwords": [
+    "this",
+    "that",
+    "with",
+    "from",
+    "have",
+    "were",
+    "they",
+    "their",
+    "about",
+    "which",
+    "when",
+    "where",
+    "there",
+    "these",
+    "those",
+    "into",
+    "over",
+    "under",
+    "also",
+    "more",
+    "most",
+    "some",
+    "such",
+    "only",
+    "very",
+    "just",
+    "than",
+    "then",
+    "what",
+    "will",
+    "would",
+    "could",
+    "should",
+    "been",
+    "being",
+    "each",
+    "other",
+    "https",
+    "http",
+    "true",
+    "false",
+    "none",
+    "null",
+    "json",
+    "file",
+    "files"
+  ]
+}
