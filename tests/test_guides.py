@@ -8,9 +8,9 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_47_guides_indexed_and_clean():
+def test_all_59_guides_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
-    assert len(guides) == 47, f"expected 47 guides, found {len(guides)}"
+    assert len(guides) == 59, f"expected 59 guides, found {len(guides)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides:
         rel = str(g.relative_to(ROOT))
@@ -25,13 +25,13 @@ def test_all_47_guides_indexed_and_clean():
 
 def test_all_7_jsonl_datasets_valid():
     specs = [
-        ("software_pricing.jsonl", 55, "url"),
+        ("software_pricing.jsonl", 75, "url"),
         ("state_contractor_boards_50.jsonl", 52, "url"),
-        ("portal_recipes_index.jsonl", 9, "target_url"),
+        ("portal_recipes_index.jsonl", 22, "target_url"),
         ("gov_portals.jsonl", 12, "url"),
         ("price_indexes.jsonl", 6, "url"),
-        ("hidden_traps.jsonl", 16, "url"),
-        ("decision_crossovers.jsonl", 12, "guide"),
+        ("hidden_traps.jsonl", 22, "url"),
+        ("decision_crossovers.jsonl", 18, "guide"),
     ]
     for name, min_rows, key in specs:
         rows = [
@@ -48,9 +48,9 @@ def test_all_7_jsonl_datasets_valid():
                 assert (ROOT / val).is_file(), f"{name}: missing guide {val}"
 
 
-def test_all_9_deterministic_recipes_valid_and_anti_captcha_safe():
+def test_all_22_deterministic_recipes_valid_and_anti_captcha_safe():
     files = sorted((ROOT / "recipes").glob("*.json"))
-    assert len(files) == 9, f"expected 9 recipes, got {len(files)}"
+    assert len(files) == 22, f"expected 22 recipes, got {len(files)}"
     for fp in files:
         obj = json.loads(fp.read_text(encoding="utf-8"))
         assert obj["schema_version"] == "teleion.web_action_recipe.v1"

@@ -1,0 +1,41 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-muse-youtube-sba",
+  "title": "YouTube Public Channel Atom Feed Monitor for Official SBA & Vendor Briefings (Tier-0 Atom XML)",
+  "trade": "small business owners tracking official SBA and software updates",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "realtime",
+  "target_url": "https://www.youtube.com/feeds/videos.xml?user=sba",
+  "locator_tiers": [
+    "tier0_atom_xml"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "channel_user_or_id": "user=sba or channel_id=UC..."
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_atom_xml",
+      "url_template": "https://www.youtube.com/feeds/videos.xml?{{channel_user_or_id}}",
+      "timeout_ms": 12000
+    }
+  ],
+  "extract": {
+    "mode": "xml_entries",
+    "entry_tag": "entry",
+    "fields": [
+      "title",
+      "published",
+      "updated",
+      "link"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_xml_tag": "entry"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-ut-dopl-license",
+  "title": "Utah DOPL Contractor and Trade License Search (Zero-CAPTCHA Tier-2 CSS + Tier-3 XPath)",
+  "trade": "Utah construction and licensed trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "realtime",
+  "target_url": "https://secure.utah.gov/llv/search/index.html",
+  "locator_tiers": [
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "full_or_business_name": "string"
+  },
+  "steps": [
+    {
+      "op": "goto",
+      "url": "https://secure.utah.gov/llv/search/index.html",
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "op": "abort_if_detected",
+      "selectors": [
+        "iframe[src*='recaptcha']",
+        "iframe[src*='turnstile']"
+      ],
+      "on_match": "halt_and_handoff_to_human"
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#fullName",
+        "xpath": "//input[@id='fullName' or @name='fullName']"
+      },
+      "value": "{{full_or_business_name}}",
+      "clear_first": true
+    },
+    {
+      "op": "click",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#containing",
+        "xpath": "//input[@id='containing']"
+      }
+    }
+  ],
+  "extract": {
+    "mode": "html_table_rows",
+    "fields": [
+      "name",
+      "profession",
+      "license_number",
+      "status",
+      "expiration_date"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_selector_present": "input#fullName"
+  }
+}

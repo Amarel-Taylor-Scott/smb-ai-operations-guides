@@ -1,0 +1,46 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-kc-building-permits",
+  "title": "Kansas City Permits & Active Licensed Trade Contractors Query (Tier-0 Socrata JSON)",
+  "trade": "Kansas City trades, HVAC, plumbing, electrical, and builders",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "daily",
+  "target_url": "https://data.kcmo.org/resource/ntw8-aacc.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.kcmo.org/resource/ntw8-aacc.json?$order=applieddate%20DESC&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "applieddate",
+      "contractorcompanyname",
+      "contractorlicnum",
+      "contractortrade",
+      "description",
+      "addedsqft"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "description",
+      "applieddate"
+    ]
+  }
+}

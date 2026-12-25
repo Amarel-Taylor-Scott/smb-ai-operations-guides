@@ -1,0 +1,44 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-muse-hn-algolia",
+  "title": "Hacker News Algolia Real-Time SMB Software Launch and Outage Feed (Tier-0 JSON API)",
+  "trade": "small business AI software and SaaS buyers",
+  "verified_at": "2026-12-25",
+  "rights_class": "factual_public_api",
+  "cadence": "realtime",
+  "target_url": "https://hn.algolia.com/api/v1/search_by_date",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "query": "string (e.g. QuickBooks pricing OR open source accounting)",
+    "hitsPerPage": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://hn.algolia.com/api/v1/search_by_date?query={{query}}&tags=story&hitsPerPage={{hitsPerPage}}",
+      "timeout_ms": 12000
+    }
+  ],
+  "extract": {
+    "mode": "json_path",
+    "root": "hits",
+    "fields": [
+      "title",
+      "url",
+      "created_at",
+      "points",
+      "num_comments",
+      "objectID"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_key": "hits"
+  }
+}

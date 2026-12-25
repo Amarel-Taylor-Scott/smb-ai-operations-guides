@@ -1,0 +1,47 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-muse-nws-weather",
+  "title": "US National Weather Service Real-Time Severe Weather Alerts (Tier-0 GeoJSON API)",
+  "trade": "roofing, tree service, HVAC, plumbing, and water restoration",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "realtime",
+  "target_url": "https://api.weather.gov/alerts/active?severity=Severe",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "state_code": "2-letter US state (optional, e.g. TX)",
+    "severity": "Severe | Extreme"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://api.weather.gov/alerts/active?severity={{severity}}&area={{state_code}}",
+      "headers": {
+        "User-Agent": "TeleionMuseBot/1.0"
+      },
+      "timeout_ms": 12000
+    }
+  ],
+  "extract": {
+    "mode": "geojson_features",
+    "fields": [
+      "event",
+      "severity",
+      "areaDesc",
+      "effective",
+      "expires",
+      "headline",
+      "description"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_key": "features"
+  }
+}

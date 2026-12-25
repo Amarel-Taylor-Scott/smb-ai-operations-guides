@@ -1,0 +1,50 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-dallas-building-permits",
+  "title": "Dallas Building Permits Lead Query with Contractor and Value Fields (Tier-0 Socrata JSON)",
+  "trade": "Dallas-Fort Worth commercial contractors, HVAC, roofing, and trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "daily",
+  "target_url": "https://www.dallasopendata.com/resource/e7gq-4sah.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "zip_code": "string",
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://www.dallasopendata.com/resource/e7gq-4sah.json?$order=issued_date%20DESC&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "permit_number",
+      "permit_type",
+      "issued_date",
+      "contractor",
+      "value",
+      "work_description",
+      "street_address",
+      "zip_code"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "permit_number",
+      "work_description",
+      "value"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-muse-federal-register",
+  "title": "US Federal Register Daily OSHA, EPA, FMCSA, and SBA Rule Alerts (Tier-0 JSON API)",
+  "trade": "construction, HVAC, pest control, trucking, and small businesses",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "cadence": "daily",
+  "target_url": "https://www.federalregister.gov/api/v1/documents.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "agency_slug": "occupational-safety-and-health-administration | environmental-protection-agency | federal-motor-carrier-safety-administration | small-business-administration",
+    "per_page": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://www.federalregister.gov/api/v1/documents.json?per_page={{per_page}}&conditions[agencies][]={{agency_slug}}",
+      "timeout_ms": 12000
+    }
+  ],
+  "extract": {
+    "mode": "json_path",
+    "root": "results",
+    "fields": [
+      "title",
+      "type",
+      "abstract",
+      "document_number",
+      "html_url",
+      "pdf_url",
+      "publication_date"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_key": "results"
+  }
+}

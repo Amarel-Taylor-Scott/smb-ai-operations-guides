@@ -1,0 +1,41 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-muse-github-releases",
+  "title": "GitHub Releases Atom Feed Monitor for Open-Source SMB Apps (Tier-0 Atom XML)",
+  "trade": "small businesses using open-source invoicing and accounting",
+  "verified_at": "2026-12-25",
+  "rights_class": "permissive_open_licence",
+  "cadence": "realtime",
+  "target_url": "https://github.com/invoiceninja/invoiceninja/releases.atom",
+  "locator_tiers": [
+    "tier0_atom_xml"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "owner_repo": "invoiceninja/invoiceninja | akaunting/akaunting | bigcapitalhq/bigcapital | frappe/erpnext"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_atom_xml",
+      "url_template": "https://github.com/{{owner_repo}}/releases.atom",
+      "timeout_ms": 12000
+    }
+  ],
+  "extract": {
+    "mode": "xml_entries",
+    "entry_tag": "entry",
+    "fields": [
+      "id",
+      "title",
+      "updated",
+      "link"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_xml_tag": "entry"
+  }
+}
