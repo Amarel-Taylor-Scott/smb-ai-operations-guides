@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "creative_hf_text_to_video_models",
+  "title": "Hugging Face Top Open-Weight Text-to-Video Models API (Wan/LTX/CogVideo)",
+  "pulse_track": "creative_news_media",
+  "feed_format": "rss_or_json_api",
+  "cadence": "daily_or_on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=downloads&direction=-1&limit=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://huggingface.co/api/models?pipeline_tag=text-to-video&sort=downloads&direction=-1&limit=5",
+      "headers": {
+        "User-Agent": "TeleionCreativePipelineComposer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "rss_or_json_api",
+    "category": "video_generation"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

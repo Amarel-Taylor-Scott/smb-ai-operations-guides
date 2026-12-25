@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "creative_wikipedia_on_this_day",
+  "title": "Wikipedia On This Day Historical Hooks API (Daily Video Ideas)",
+  "pulse_track": "creative_news_media",
+  "feed_format": "rss_or_json_api",
+  "cadence": "daily_or_on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/12/25",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/12/25",
+      "headers": {
+        "User-Agent": "TeleionCreativePipelineComposer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "rss_or_json_api",
+    "category": "ideation_trends"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

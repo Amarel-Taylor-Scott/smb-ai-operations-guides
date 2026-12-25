@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "creative_lobsters_tech_rss",
+  "title": "Lobste.rs Engineering & Open-Source News RSS Feed",
+  "pulse_track": "creative_news_media",
+  "feed_format": "rss_or_json_api",
+  "cadence": "daily_or_on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://lobste.rs/rss",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://lobste.rs/rss",
+      "headers": {
+        "User-Agent": "TeleionCreativePipelineComposer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "rss_or_json_api",
+    "category": "news_search"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

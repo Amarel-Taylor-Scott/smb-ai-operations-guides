@@ -1,0 +1,121 @@
+{
+  "schema_version": "teleion.creative_pipeline_grid.v1",
+  "grid_id": "universal_deterministic_creative_pipeline_composer",
+  "description": "Configuration settings grid governing deterministic Ken Burns FFmpeg filtergraphs, live zero-key news search, 5W1H perspective-prism ideation matrices, consent-first opt-in schemas, and open-weight image/background workflows.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 12
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 32768,
+      "high": 2097152,
+      "default": 524288
+    },
+    "max_news_items": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 30,
+      "default": 8
+    },
+    "default_fps": {
+      "type": "integer_range",
+      "low": 24,
+      "high": 60,
+      "default": 30
+    },
+    "default_duration_seconds": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 30,
+      "default": 6
+    },
+    "supersample_scale": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 6,
+      "default": 4
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    },
+    "date_prefix_len": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 20,
+      "default": 10
+    }
+  },
+  "constraints": [
+    "request_timeout_seconds < max_response_bytes",
+    "default_fps >= 24"
+  ],
+  "aspect_presets": {
+    "9x16": {
+      "width": 1080,
+      "height": 1920
+    },
+    "16x9": {
+      "width": 1920,
+      "height": 1080
+    },
+    "1x1": {
+      "width": 1080,
+      "height": 1080
+    }
+  },
+  "motion_presets": {
+    "zoom_in": {
+      "zoom_expr": "min(zoom+0.0015,1.25)",
+      "x_expr": "iw/2-(iw/zoom/2)",
+      "y_expr": "ih/2-(ih/zoom/2)"
+    },
+    "zoom_out": {
+      "zoom_expr": "if(lte(zoom,1.0),1.25,max(1.001,zoom-0.0015))",
+      "x_expr": "iw/2-(iw/zoom/2)",
+      "y_expr": "ih/2-(ih/zoom/2)"
+    },
+    "pan_lr": {
+      "zoom_expr": "1.18",
+      "x_expr": "min(iw-iw/zoom,on*((iw-iw/zoom)/{frames}))",
+      "y_expr": "ih/2-(ih/zoom/2)"
+    },
+    "pan_rl": {
+      "zoom_expr": "1.18",
+      "x_expr": "max(0,(iw-iw/zoom)-on*((iw-iw/zoom)/{frames}))",
+      "y_expr": "ih/2-(ih/zoom/2)"
+    },
+    "diag_tl_br": {
+      "zoom_expr": "min(zoom+0.0012,1.22)",
+      "x_expr": "min(iw-iw/zoom,on*((iw-iw/zoom)/{frames}))",
+      "y_expr": "min(ih-ih/zoom,on*((ih-ih/zoom)/{frames}))"
+    }
+  },
+  "five_w_one_h": [
+    "who",
+    "what",
+    "when",
+    "where",
+    "why",
+    "how"
+  ],
+  "perspective_lenses": [
+    "frontline_operator",
+    "skeptical_buyer",
+    "cost_auditor",
+    "workflow_automator",
+    "contrarian_mythbuster"
+  ],
+  "user_agent": "TeleionCreativePipelineComposer/1.0 (+https://intel.teleionlabs.com)",
+  "endpoints": {
+    "hn_news": "https://hn.algolia.com/api/v1/search_by_date?query={query}&tags=story&hitsPerPage={limit}",
+    "google_news_rss": "https://news.google.com/rss/search?q={query}&hl=en-US&gl=US&ceid=US:en",
+    "wikimedia_onthisday": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/events/{month}/{day}"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "creative_hn_algolia_news_search",
+  "title": "Hacker News Algolia Real-Time Tech & Startup News Search API",
+  "pulse_track": "creative_news_media",
+  "feed_format": "rss_or_json_api",
+  "cadence": "daily_or_on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://hn.algolia.com/api/v1/search_by_date?query=video+generation&tags=story&hitsPerPage=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=video+generation&tags=story&hitsPerPage=5",
+      "headers": {
+        "User-Agent": "TeleionCreativePipelineComposer/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "rss_or_json_api",
+    "category": "news_search"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

@@ -1,12 +1,12 @@
-# Open Business Operations, Polyglot & 24-Language Search Swarm, Zero-Key Utility APIs, Lawful Dorks & 1,116 Grok Bot Templates
+# Open Business Operations, Deterministic Creative/Video/News Stack, Polyglot Search Swarm, Zero-Key Utility APIs & 1,118 Grok Bot Templates
 
-Full-spectrum open-source intelligence, data normalization, and business operations repository: 22 empirically verified zero-key data-standardization utility APIs (US Census single & 10k-batch address standardizer, FCC FIPS, UK Postcodes, France BAN, USGS elevation, NHTSA VIN/recalls, CMS NPI, Cloudflare DoH MX, ECB FX, Nager holidays, NWS/Open-Meteo/NOAA tides) + 14 self-hosted normalization GitHub systems (`libpostal`, `usaddress`, `valhalla`, `libphonenumber`, `splink`, `docling`, `gotenberg`, `Stirling-PDF`), 123 global multilingual search engines and archives, 64 lawful search-operator/dork recipes, 3,477 net-new live-verified GitHub repos (incl. 24 programming languages), 56 flagship corporate functional-unit systems, 8 live SEC EDGAR 10-K benchmarks, 40 common and esoteric blue-collar trades, 30 flagship copy-paste Grok Bot templates + 1,086 matrix blueprints, 6 grid-governed pure-stdlib CLIs, and 83 verified HTTP-200 recipes.
+Full-spectrum open-source intelligence, deterministic creative production, data normalization, and business operations repository: 23 verified HTTP-200 news/trend/image/CC0-background APIs, 24 flagship OSS creative/image/background/video/social/news GitHub systems (ComfyUI, FLUX, rembg, BiRefNet, IOPaint, Upscayl, Remotion, Manim, faster-whisper, Kokoro, Postiz, Listmonk, Mautic, RSSHub, changedetection.io, n8n), 40 published Teleion MIT deterministic toolkits (kenburns, human-pace-social-autoposter, postguard, pinterest-pin-studio, leadova, feedbrief, polymodal-5w1h-ideation-graph-engine, 6 reel factories), 22 zero-key utility APIs (US Census single & 10k-batch address standardizer, FCC FIPS, NHTSA VIN, CMS NPI, Cloudflare DoH MX, ECB FX), 14 OSS normalization systems, 123 global multilingual search engines, 64 lawful dorks, 3,477 net-new GitHub repos (incl. 24 programming languages), 56 flagship business systems, 8 SEC EDGAR 10-K benchmarks, 40 blue-collar trades, 32 flagship + 1,086 matrix Grok Bot templates, 7 grid-governed pure-stdlib CLIs, and 106 verified HTTP-200 recipes.
 
 Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (101 guides + 30 flagship Grok Bot templates + 1,086 matrix blueprints + 25 datasets + 83 live recipes + 6 grid-governed CLIs)
+## What is inside (105 guides + 32 flagship Grok Bot templates + 1,086 matrix blueprints + 28 datasets + 106 live recipes + 7 grid-governed CLIs)
 
-### Global search engines, lawful dorks, 24 programming languages, Wayback & daily AI radars (`guides/radar/`)
+### Global search engines, lawful dorks, live news & ideation, 24 languages & daily AI radars (`guides/radar/`)
 - [Breaking the Python/JS Bubble: 24 Programming Languages Across Live Open-Source GitHub Tools & Systems](guides/radar/24-programming-languages-github-tool-and-system-ecosystem.md)
 - [Daily CPU LLMs, GGUF Quantization, ONNX, and Edge Inference Radar](guides/radar/daily-cpu-llms-gguf-quantization-and-edge-radar.md)
 - [Daily New LLMs, Papers, Benchmarks, Situations, and Trending GitHub Repos Radar](guides/radar/daily-new-llms-benchmarks-and-situations-radar.md)
@@ -14,6 +14,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [123 Live-Verified Global Search Engines, Archives & Multilingual Open-Data Portals](guides/radar/global-multilingual-search-engines-and-archives-directory.md)
 - [Lawful Search Operators, Google/Web Dorks & Creative "Gray-Cat" Public Discovery Playbook](guides/radar/lawful-search-operators-google-dorks-and-graycat-discovery.md)
 - [Wayback Machine CDX & Common Crawl Time-Machine Intelligence Tricks (Zero API Key)](guides/radar/wayback-cdx-and-common-crawl-historical-intelligence-tricks.md)
+- [Zero-Key Live News Search, Trend Hook APIs & Deterministic 5W1H Ideation Matrices ($0)](guides/radar/zero-key-live-news-search-ideation-prisms-and-trend-hook-apis.md)
 
 ### Open-source GitHub systems by functional unit, vertical, entity archetype & swarm catalog (`guides/systems/`)
 - [Entity-Archetype Software & AI Agent Stack Blueprints (8 Company Types from Solo LLC to Scaling SaaS)](guides/systems/entity-archetype-software-stack-blueprints.md)
@@ -53,7 +54,9 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [Blue-Collar On-the-Ground AI Field Handbook (Zero Coding, Phone-First)](guides/bluecollar/bluecollar-zero-tech-ai-field-handbook.md)
 - [The 1086-Blueprint Grok Bot Template Matrix (40 Trades x 21 SMB Verticals x 17 Functional Units x 8 Entities)](guides/bluecollar/grok-bot-1086-scenario-template-matrix-guide.md)
 
-### 30 Copy-paste flagship Grok Bot templates (`templates/grok-bots/`)
+### 32 Copy-paste flagship Grok Bot templates (`templates/grok-bots/`)
+- [Grok Bot Template #31: Deterministic Video, Ken Burns & Image/Background Production Director](templates/grok-bots/31-creative-video-kenburns-and-image-prompt-director.md)
+- [Grok Bot Template #32: Consent-First Community Opt-In & Daily News Ideation Desk](templates/grok-bots/32-consent-first-community-optin-and-daily-news-ideation-desk.md)
 - [Grok Bot Template #1: Instant Missed-Call Textback, Emergency Triage & Intake (EN + ES)](templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md)
 - [Grok Bot Template #2: Truck-Cab Voice Memo to Good / Better / Best Written Estimate](templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md)
 - [Grok Bot Template #3: Dead-Estimate & Past-Customer Revival Machine (Zero Ad Spend)](templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md)
@@ -158,7 +161,8 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
-### 6 Grid-governed pure-stdlib CLIs (`tools/`)
+### 7 Grid-governed pure-stdlib CLIs (`tools/`)
+- [`tools/creative_pipeline_composer.py`](tools/creative_pipeline_composer.py) + [`tools/creative_pipeline_grid.json`](tools/creative_pipeline_grid.json): zero-jitter FFmpeg Ken Burns composer, live HN Algolia + Google News RSS searcher, 30-angle 5W1H perspective-prism ideation matrix, consent-first community opt-in schema, and FLUX/ComfyUI/rembg pipeline spec.
 - [`tools/data_utility_normalizer.py`](tools/data_utility_normalizer.py) + [`tools/data_utility_grid.json`](tools/data_utility_grid.json): US Census address standardizer/FIPS, USGS elevation, NHTSA VIN decoder, Cloudflare DoH MX, ECB FX, holidays, daylight, and CMS NPI lookup.
 - [`tools/dork_and_operator_workbench.py`](tools/dork_and_operator_workbench.py) + [`tools/dork_operator_grid.json`](tools/dork_operator_grid.json): compiles 64 lawful search-operator, Google/DDG dork, GitHub code-search, Wayback CDX, SoQL, CKAN, OpenAlex, and self-audit queries.
 - [`tools/polyglot_swarm.py`](tools/polyglot_swarm.py) + [`tools/diversity_swarm_grid.json`](tools/diversity_swarm_grid.json): multi-language, multi-locale, and controlled-chaos search diversity swarm with Shannon-entropy scoring across 123 verified global engines and archives.
@@ -166,13 +170,39 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`tools/entity_and_repo_scout.py`](tools/entity_and_repo_scout.py) + [`tools/entity_scout_grid.json`](tools/entity_scout_grid.json): queries GLEIF LEI, ProPublica IRS 990, FDIC banks, Launch HN startups, and GitHub repos live into Format-2 JSONL.
 - [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): queries 33 live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom, and marketing RSS feeds into Format-2 JSONL.
 
-### Data standardization, deterministic web action & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
+### Creative production, data standardization, deterministic web action & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
+- [Consent-First Facebook Group Membership Questions, Safe Community Intake & Human-Paced Social Autoposting](guides/automation/consent-first-facebook-group-join-questions-and-safe-social-autoposting.md)
+- [Deterministic Ken Burns, FFmpeg Video Factories, Programmatic Reels & Karaoke Caption Pipelines ($0)](guides/automation/deterministic-ken-burns-ffmpeg-reels-and-faceless-video-factory.md)
 - [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
 - [22 Verified Zero-Key Data Standardization, US Census Address Geocoding & Utility APIs ($0)](guides/automation/free-data-standardization-address-geocoding-and-utility-apis.md)
 - [14 Self-Hosted Open-Source GitHub Systems for Address Parsing, Phone/Email Validation, CRM Deduplication & PDF/OCR](guides/automation/self-hosted-github-normalization-dedupe-ocr-and-pdf-systems.md)
+- [Tensor.Art, ComfyUI, FLUX, Open-Weight Image Generation & Zero-Cost Background Removal Stack](guides/automation/tensor-art-comfyui-flux-image-generation-and-background-removal-stack.md)
 - [`recipes/austin_construction_permits_socrata.json`](recipes/austin_construction_permits_socrata.json): Austin Construction Permits Lead Query (Tier-0 Socrata JSON)
 - [`recipes/ca_cslb_license_prefill.json`](recipes/ca_cslb_license_prefill.json): California CSLB Contractor License Pre-Fill with Human CAPTCHA Checkpoint
 - [`recipes/chicago_building_permits_socrata.json`](recipes/chicago_building_permits_socrata.json): Chicago Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
+- [`recipes/creative_aihorde_active_image_models.json`](recipes/creative_aihorde_active_image_models.json): AI Horde Decentralized Free Open-Weight Image Models API
+- [`recipes/creative_arstechnica_news_rss.json`](recipes/creative_arstechnica_news_rss.json): Ars Technica Technology News RSS Feed
+- [`recipes/creative_bbc_world_news_rss.json`](recipes/creative_bbc_world_news_rss.json): BBC World News Official RSS Feed
+- [`recipes/creative_civitai_public_models_api.json`](recipes/creative_civitai_public_models_api.json): Civitai Public Open-Weight Diffusion Checkpoints & LoRA API
+- [`recipes/creative_cnbc_business_rss.json`](recipes/creative_cnbc_business_rss.json): CNBC Top Business & Finance News RSS Feed
+- [`recipes/creative_freesound_cc0_portal.json`](recipes/creative_freesound_cc0_portal.json): Poly Haven Public CC0 3D Textures, HDRIs & Models API
+- [`recipes/creative_google_news_rss_search.json`](recipes/creative_google_news_rss_search.json): Google News Topic & Keyword Search RSS Feed
+- [`recipes/creative_guardian_world_rss.json`](recipes/creative_guardian_world_rss.json): The Guardian World & Technology Open RSS Feed
+- [`recipes/creative_hf_image_segmentation_bg.json`](recipes/creative_hf_image_segmentation_bg.json): Hugging Face Top Open-Weight Background Removal & Segmentation Models API
+- [`recipes/creative_hf_text_to_image_models.json`](recipes/creative_hf_text_to_image_models.json): Hugging Face Top Open-Weight Text-to-Image Models API (FLUX/SDXL/LoRA)
+- [`recipes/creative_hf_text_to_video_models.json`](recipes/creative_hf_text_to_video_models.json): Hugging Face Top Open-Weight Text-to-Video Models API (Wan/LTX/CogVideo)
+- [`recipes/creative_hn_algolia_news_search.json`](recipes/creative_hn_algolia_news_search.json): Hacker News Algolia Real-Time Tech & Startup News Search API
+- [`recipes/creative_internet_archive_video_api.json`](recipes/creative_internet_archive_video_api.json): Internet Archive Public Domain B-Roll Video & Audio Search API
+- [`recipes/creative_lobsters_tech_rss.json`](recipes/creative_lobsters_tech_rss.json): Lobste.rs Engineering & Open-Source News RSS Feed
+- [`recipes/creative_mastodon_public_tag_rss.json`](recipes/creative_mastodon_public_tag_rss.json): Mastodon Public Hashtag RSS Feed (Decentralized Social Pulse)
+- [`recipes/creative_nasa_images_video_api.json`](recipes/creative_nasa_images_video_api.json): NASA Public Domain Image & Video B-Roll Library API
+- [`recipes/creative_npr_news_rss.json`](recipes/creative_npr_news_rss.json): NPR Top Stories Official RSS Feed
+- [`recipes/creative_pbs_newshour_rss.json`](recipes/creative_pbs_newshour_rss.json): PBS NewsHour Headlines Official RSS Feed
+- [`recipes/creative_techcrunch_news_rss.json`](recipes/creative_techcrunch_news_rss.json): TechCrunch Startups & AI News RSS Feed
+- [`recipes/creative_theverge_news_rss.json`](recipes/creative_theverge_news_rss.json): The Verge Tech & Media RSS Feed
+- [`recipes/creative_wikimedia_commons_media_api.json`](recipes/creative_wikimedia_commons_media_api.json): Wikimedia Commons Free Stock Photos, Diagrams & Video Search API
+- [`recipes/creative_wikimedia_trending_pageviews.json`](recipes/creative_wikimedia_trending_pageviews.json): Wikimedia REST Top Trending Articles & Daily Pageviews API
+- [`recipes/creative_wikipedia_on_this_day.json`](recipes/creative_wikipedia_on_this_day.json): Wikipedia On This Day Historical Hooks API (Daily Video Ideas)
 - [`recipes/ct_licensed_contractors_socrata.json`](recipes/ct_licensed_contractors_socrata.json): Connecticut Official Active Trade Credentials (Zero-CAPTCHA Tier-0 Socrata JSON)
 - [`recipes/dallas_building_permits_socrata.json`](recipes/dallas_building_permits_socrata.json): Dallas Building Permits Lead Query with Contractor and Value Fields (Tier-0 Socrata JSON)
 - [`recipes/entity_fdic_active_banks_api.json`](recipes/entity_fdic_active_banks_api.json): FDIC BankFind Official Active US Financial Institutions & Lenders API (Zero-Key JSON)
@@ -254,7 +284,10 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`recipes/util_zippopotam_postal.json`](recipes/util_zippopotam_postal.json): Zippopotam.us 60-Country Postal/ZIP Code Normalizer API
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
-### Structured machine-readable datasets (`data/`: 25 JSONL files)
+### Structured machine-readable datasets (`data/`: 28 JSONL files)
+- [`data/creative_news_media_apis_23.jsonl`](data/creative_news_media_apis_23.jsonl): 23 empirically verified HTTP-200 zero-key news, trend-hook, open-weight model, CC0 background media & social RSS feeds.
+- [`data/oss_creative_video_social_news_24.jsonl`](data/oss_creative_video_social_news_24.jsonl): 24 live-verified flagship open-source image-gen, background-removal, video/caption, social, newsletter & news GitHub systems.
+- [`data/teleion_deterministic_creative_toolkits_40.jsonl`](data/teleion_deterministic_creative_toolkits_40.jsonl): 40 published Amarel-Taylor-Scott MIT deterministic Ken Burns, reel, image, social, ideation & news-radar repositories.
 - [`data/zero_key_utility_normalization_apis_22.jsonl`](data/zero_key_utility_normalization_apis_22.jsonl): 22 empirically verified HTTP-200 zero-key utility & standardization APIs (US Census address, FCC FIPS, NHTSA VIN, CMS NPI, Cloudflare DoH MX, ECB FX, holidays, daylight, weather, tides).
 - [`data/oss_normalization_utility_systems_14.jsonl`](data/oss_normalization_utility_systems_14.jsonl): 14 live-verified open-source GitHub normalization, deduplication, routing & PDF/OCR utility systems.
 - [`data/lawful_search_operators_and_dorks_64.jsonl`](data/lawful_search_operators_and_dorks_64.jsonl): 64 lawful search-operator, web dork, GitHub Code Search, Wayback CDX, SoQL, CKAN, scholarly, and self-audit query recipes.
@@ -267,7 +300,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`data/entity_archetype_stacks_8.jsonl`](data/entity_archetype_stacks_8.jsonl): 8 entity-archetype software & AI agent stack blueprints.
 - [`data/public_company_sec_benchmarks.jsonl`](data/public_company_sec_benchmarks.jsonl): 8 live SEC EDGAR 10-K XBRL public company benchmarks.
 - [`data/bluecollar_trades_catalog_40.jsonl`](data/bluecollar_trades_catalog_40.jsonl): 40 common, heavy-civil, and esoteric blue-collar trades.
-- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 30 flagship copy-paste Grok Bot templates.
+- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 32 flagship copy-paste Grok Bot templates.
 - [`data/daily_ai_timeseries_cpu_feeds.jsonl`](data/daily_ai_timeseries_cpu_feeds.jsonl): 22 verified zero-key daily time-series, LLM, benchmark & CPU GGUF feeds.
 - [`data/marketing_creator_community_sources.jsonl`](data/marketing_creator_community_sources.jsonl): 15 marketing RSS, YouTube Atom, podcast API & privacy-safe community workflows.
 - [`data/timeseries_and_cpu_llm_reference_catalog.jsonl`](data/timeseries_and_cpu_llm_reference_catalog.jsonl): 14 open time-series models, benchmarks & CPU/edge LLM engines.
@@ -275,7 +308,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 free local lead search tools.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor licensing boards.
-- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 83 verified live portal, Muse, pulse, entity, and utility recipes.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 106 verified live portal, Muse, pulse, entity, utility, and creative/news recipes.
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED price series.
 - [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 22 verified SMB pricing, card-rate, contract, and privacy traps.
