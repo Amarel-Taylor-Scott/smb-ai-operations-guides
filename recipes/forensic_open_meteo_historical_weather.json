@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "forensic_open_meteo_historical_weather",
+  "title": "Open-Meteo Historical Weather Archive API (Hourly Rain/Cloud/Wind Since 1940)",
+  "pulse_track": "forensic_corroboration",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2026-12-01&end_date=2026-12-01&hourly=temperature_2m,precipitation,cloud_cover",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7128&longitude=-74.0060&start_date=2026-12-01&end_date=2026-12-01&hourly=temperature_2m,precipitation,cloud_cover",
+      "headers": {
+        "User-Agent": "TeleionForensicSignalVerifier/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "category": "weather_corroboration"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

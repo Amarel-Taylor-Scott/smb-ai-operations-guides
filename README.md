@@ -1,10 +1,10 @@
-# Open Business Operations, Open Semantic Archive Distillation, Deterministic Creative/Video/News Stack, Polyglot Search Swarm & 1,119 Grok Bot Templates
+# Open Business Operations, Physical-World AI Forensics, Open Semantic Archive Distillation, Creative/Video/News Stack & 1,120 Grok Bot Templates
 
-Full-spectrum open-source intelligence, PII-firewalled archive distillation, deterministic creative production, data normalization, and business operations repository: 18 Open Semantic Search / investigative archive / PII-firewall / grammar-NLP / knowledge-graph systems (Aleph, Open Semantic Search, sist2, Paperless-ngx, Tika, Presidio, spaCy, Stanza, GLiNER, GraphRAG, LightRAG, Meilisearch, Typesense, Qdrant, LanceDB, RAGFlow, Haystack, Mem0), 23 verified HTTP-200 news/trend/image/CC0-background APIs, 24 OSS creative/video/social/news systems, 40 published Teleion MIT toolkits, 22 zero-key utility APIs (US Census 10k-batch address standardizer, FCC FIPS, NHTSA VIN, CMS NPI, Cloudflare DoH MX, ECB FX), 14 OSS normalization systems, 123 global search engines, 64 lawful dorks, 3,477 net-new GitHub repos (incl. 24 programming languages), 56 flagship business systems, 8 SEC EDGAR 10-K benchmarks, 40 blue-collar trades, 33 flagship + 1,086 matrix Grok Bot templates, 8 grid-governed pure-stdlib CLIs, and 106 verified HTTP-200 recipes.
+Full-spectrum open-source intelligence, physical-world forensic verification (ENF power-grid correlation, sun-shadow chronolocation, Open-Meteo weather archive, Sentinel-2 STAC, C2PA, ExifTool, Sherloq, ShadowFinder, Benford's Law), PII-firewalled Open Semantic archive distillation (18 OSS repos), deterministic creative/video/news production (23 APIs, 24 OSS repos, 40 Teleion MIT toolkits), zero-key normalization utilities (US Census 10k-batch, FCC FIPS, NHTSA VIN, CMS NPI, DoH MX, ECB FX), 123 global search engines, 64 lawful dorks, 3,477 net-new GitHub repos (incl. 24 programming languages), 56 flagship business systems, 8 SEC EDGAR 10-K benchmarks, 40 blue-collar trades, 34 flagship + 1,086 matrix Grok Bot templates, 9 grid-governed pure-stdlib CLIs, and 116 verified HTTP-200 recipes.
 
 Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (107 guides + 33 flagship Grok Bot templates + 1,086 matrix blueprints + 29 datasets + 106 live recipes + 8 grid-governed CLIs)
+## What is inside (109 guides + 34 flagship Grok Bot templates + 1,086 matrix blueprints + 31 datasets + 116 live recipes + 9 grid-governed CLIs)
 
 ### Global search engines, lawful dorks, live news & ideation, 24 languages & daily AI radars (`guides/radar/`)
 - [Breaking the Python/JS Bubble: 24 Programming Languages Across Live Open-Source GitHub Tools & Systems](guides/radar/24-programming-languages-github-tool-and-system-ecosystem.md)
@@ -54,10 +54,11 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [Blue-Collar On-the-Ground AI Field Handbook (Zero Coding, Phone-First)](guides/bluecollar/bluecollar-zero-tech-ai-field-handbook.md)
 - [The 1086-Blueprint Grok Bot Template Matrix (40 Trades x 21 SMB Verticals x 17 Functional Units x 8 Entities)](guides/bluecollar/grok-bot-1086-scenario-template-matrix-guide.md)
 
-### 33 Copy-paste flagship Grok Bot templates (`templates/grok-bots/`)
+### 34 Copy-paste flagship Grok Bot templates (`templates/grok-bots/`)
 - [Grok Bot Template #31: Deterministic Video, Ken Burns & Image/Background Production Director](templates/grok-bots/31-creative-video-kenburns-and-image-prompt-director.md)
 - [Grok Bot Template #32: Consent-First Community Opt-In & Daily News Ideation Desk](templates/grok-bots/32-consent-first-community-optin-and-daily-news-ideation-desk.md)
 - [Grok Bot Template #33: PII-Firewalled Archive Distiller, Grammar Extractor & Org Brain Architect](templates/grok-bots/33-archive-distiller-ontology-and-pii-firewalled-knowledge-architect.md)
+- [Grok Bot Template #34: Forensic Signal, Chronolocation & Deterministic Evidence Verification Analyst](templates/grok-bots/34-forensic-signal-chronolocation-and-evidence-verification-analyst.md)
 - [Grok Bot Template #1: Instant Missed-Call Textback, Emergency Triage & Intake (EN + ES)](templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md)
 - [Grok Bot Template #2: Truck-Cab Voice Memo to Good / Better / Best Written Estimate](templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md)
 - [Grok Bot Template #3: Dead-Estimate & Past-Customer Revival Machine (Zero Ad Spend)](templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md)
@@ -162,7 +163,8 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
-### 8 Grid-governed pure-stdlib CLIs (`tools/`)
+### 9 Grid-governed pure-stdlib CLIs (`tools/`)
+- [`tools/forensic_signal_verifier.py`](tools/forensic_signal_verifier.py) + [`tools/forensic_verifier_grid.json`](tools/forensic_verifier_grid.json): ENF power-grid sliding Pearson lag correlation, Benford's Law MAD audit, spherical-astronomy solar shadow chronolocation & live Open-Meteo historical weather corroboration.
 - [`tools/archive_semantic_distiller.py`](tools/archive_semantic_distiller.py) + [`tools/archive_distiller_grid.json`](tools/archive_distiller_grid.json): fail-closed PII-firewalled archive distiller extracting SVO grammar triples, acronyms, concept terms & cross-doc knowledge graph edges.
 - [`tools/creative_pipeline_composer.py`](tools/creative_pipeline_composer.py) + [`tools/creative_pipeline_grid.json`](tools/creative_pipeline_grid.json): zero-jitter FFmpeg Ken Burns composer, live HN Algolia + Google News RSS searcher, 30-angle 5W1H ideation matrix, consent-first opt-in schema & FLUX/rembg spec.
 - [`tools/data_utility_normalizer.py`](tools/data_utility_normalizer.py) + [`tools/data_utility_grid.json`](tools/data_utility_grid.json): US Census address standardizer/FIPS, USGS elevation, NHTSA VIN decoder, Cloudflare DoH MX, ECB FX, holidays, daylight & CMS NPI lookup.
@@ -172,7 +174,9 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`tools/entity_and_repo_scout.py`](tools/entity_and_repo_scout.py) + [`tools/entity_scout_grid.json`](tools/entity_scout_grid.json): queries GLEIF LEI, ProPublica IRS 990, FDIC banks, Launch HN startups & GitHub repos live into Format-2 JSONL.
 - [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): queries 33 live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom & marketing RSS feeds into Format-2 JSONL.
 
-### Archive distillation, creative production, data standardization & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
+### Physical forensics, archive distillation, creative production, data standardization & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
+- [10 High-Leverage AI + Deterministic Investigation & Verification Use Cases for Business, Compliance & Civic Ops](guides/automation/10-non-obvious-ai-investigation-and-verification-use-cases-for-business-and-civic-ops.md)
+- [Physical-World AI Forensics: ENF Power-Grid Timestamping, Sun-Shadow Chronolocation, Satellite STAC & Media Verification ($0)](guides/automation/ai-physical-world-forensics-enf-power-grid-sun-shadows-and-satellite-verification.md)
 - [Consent-First Facebook Group Membership Questions, Safe Community Intake & Human-Paced Social Autoposting](guides/automation/consent-first-facebook-group-join-questions-and-safe-social-autoposting.md)
 - [Deterministic Ken Burns, FFmpeg Video Factories, Programmatic Reels & Karaoke Caption Pipelines ($0)](guides/automation/deterministic-ken-burns-ffmpeg-reels-and-faceless-video-factory.md)
 - [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
@@ -216,6 +220,16 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`recipes/entity_sec_edgar_company_tickers.json`](recipes/entity_sec_edgar_company_tickers.json): SEC EDGAR Official US Public Company Tickers & CIK Directory (Zero-Key JSON)
 - [`recipes/entity_sec_edgar_xbrl_companyfacts.json`](recipes/entity_sec_edgar_xbrl_companyfacts.json): SEC EDGAR Live XBRL Financial Facts API (10-K/10-Q Revenue, Assets & Filings)
 - [`recipes/fmcsa_eld_registry.json`](recipes/fmcsa_eld_registry.json): FMCSA Registered Trucking ELD Table Extraction (Tier-2 Table ID + Tier-3 XPath)
+- [`recipes/forensic_aws_earth_search_sentinel2_stac.json`](recipes/forensic_aws_earth_search_sentinel2_stac.json): AWS Earth Search Sentinel-2 L2A Satellite Imagery STAC API (10m Optical)
+- [`recipes/forensic_ms_planetary_computer_stac.json`](recipes/forensic_ms_planetary_computer_stac.json): Microsoft Planetary Computer Open Earth Observation STAC Catalog API
+- [`recipes/forensic_nasa_eonet_natural_events.json`](recipes/forensic_nasa_eonet_natural_events.json): NASA EONET Global Wildfires, Storms & Natural Events Verification API
+- [`recipes/forensic_neso_uk_grid_frequency_ckan.json`](recipes/forensic_neso_uk_grid_frequency_ckan.json): UK NESO Historic 50Hz Power Grid Frequency Open Data CKAN API (ENF Reference)
+- [`recipes/forensic_noaa_swpc_geomagnetic_kp.json`](recipes/forensic_noaa_swpc_geomagnetic_kp.json): NOAA SWPC Space Weather & Planetary K-Index Historical JSON API
+- [`recipes/forensic_open_meteo_historical_weather.json`](recipes/forensic_open_meteo_historical_weather.json): Open-Meteo Historical Weather Archive API (Hourly Rain/Cloud/Wind Since 1940)
+- [`recipes/forensic_osm_nominatim_status.json`](recipes/forensic_osm_nominatim_status.json): OpenStreetMap Nominatim Geocoding & Place-Verification API
+- [`recipes/forensic_usgs_earthquake_geojson_api.json`](recipes/forensic_usgs_earthquake_geojson_api.json): USGS Earthquake Hazards Historical & Real-Time Seismic GeoJSON API
+- [`recipes/forensic_wayback_cdx_web_forensics.json`](recipes/forensic_wayback_cdx_web_forensics.json): Internet Archive Wayback CDX Historical Webpage Snapshot Verification API
+- [`recipes/forensic_zenodo_enf_datasets_api.json`](recipes/forensic_zenodo_enf_datasets_api.json): Zenodo Open Science API Search for Electric Network Frequency (ENF) Grid Datasets
 - [`recipes/kc_building_permits_socrata.json`](recipes/kc_building_permits_socrata.json): Kansas City Permits & Active Licensed Trade Contractors Query (Tier-0 Socrata JSON)
 - [`recipes/la_building_permits_socrata.json`](recipes/la_building_permits_socrata.json): Los Angeles Building Permits Lead Query (Tier-0 Socrata JSON)
 - [`recipes/montgomery_md_permits_socrata.json`](recipes/montgomery_md_permits_socrata.json): Montgomery County Maryland Building Permits Lead Query (Tier-0 Socrata JSON)
@@ -288,7 +302,9 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`recipes/util_zippopotam_postal.json`](recipes/util_zippopotam_postal.json): Zippopotam.us 60-Country Postal/ZIP Code Normalizer API
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
-### Structured machine-readable datasets (`data/`: 29 JSONL files)
+### Structured machine-readable datasets (`data/`: 31 JSONL files)
+- [`data/forensic_corroboration_apis_10.jsonl`](data/forensic_corroboration_apis_10.jsonl): 10 live HTTP-200 zero-key forensic corroboration APIs (Open-Meteo archive, UK NESO 50Hz grid frequency, Zenodo ENF, Sentinel-2/Planetary Computer STAC, USGS seismic, NASA EONET, NOAA Kp, Wayback CDX, OSM).
+- [`data/oss_forensic_chronolocation_and_enf_20.jsonl`](data/oss_forensic_chronolocation_and_enf_20.jsonl): 20 live-verified open-source forensic, ENF, sun-shadow chronolocation, C2PA, image/PDF forensics & satellite STAC GitHub systems.
 - [`data/oss_semantic_archive_and_kg_systems_18.jsonl`](data/oss_semantic_archive_and_kg_systems_18.jsonl): 18 live-verified open-source Open Semantic Search, investigative archive (Aleph), PII-firewall (Presidio), grammar NLP (spaCy/Stanza/GLiNER) & KG/vector systems.
 - [`data/creative_news_media_apis_23.jsonl`](data/creative_news_media_apis_23.jsonl): 23 empirically verified HTTP-200 zero-key news, trend-hook, open-weight model, CC0 background media & social RSS feeds.
 - [`data/oss_creative_video_social_news_24.jsonl`](data/oss_creative_video_social_news_24.jsonl): 24 live-verified flagship open-source image-gen, background-removal, video/caption, social, newsletter & news GitHub systems.
@@ -305,7 +321,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`data/entity_archetype_stacks_8.jsonl`](data/entity_archetype_stacks_8.jsonl): 8 entity-archetype software & AI agent stack blueprints.
 - [`data/public_company_sec_benchmarks.jsonl`](data/public_company_sec_benchmarks.jsonl): 8 live SEC EDGAR 10-K XBRL public company benchmarks.
 - [`data/bluecollar_trades_catalog_40.jsonl`](data/bluecollar_trades_catalog_40.jsonl): 40 common, heavy-civil & esoteric blue-collar trades.
-- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 33 flagship copy-paste Grok Bot templates.
+- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 34 flagship copy-paste Grok Bot templates.
 - [`data/daily_ai_timeseries_cpu_feeds.jsonl`](data/daily_ai_timeseries_cpu_feeds.jsonl): 22 verified zero-key daily time-series, LLM, benchmark & CPU GGUF feeds.
 - [`data/marketing_creator_community_sources.jsonl`](data/marketing_creator_community_sources.jsonl): 15 marketing RSS, YouTube Atom, podcast API & privacy-safe community workflows.
 - [`data/timeseries_and_cpu_llm_reference_catalog.jsonl`](data/timeseries_and_cpu_llm_reference_catalog.jsonl): 14 open time-series models, benchmarks & CPU/edge LLM engines.
@@ -313,7 +329,7 @@ Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribu
 - [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 free local lead search tools.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor licensing boards.
-- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 106 verified live portal, Muse, pulse, entity, utility & creative/news recipes.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 116 verified live portal, Muse, pulse, entity, utility, creative/news & forensic corroboration recipes.
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD & rebate portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED price series.
 - [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 22 verified SMB pricing, card-rate, contract & privacy traps.

@@ -1,0 +1,14 @@
+# 10 High-Leverage AI + Deterministic Investigation & Verification Use Cases for Business, Compliance & Civic Ops
+
+Verified live on 2026-12-25. Moving AI beyond generic chatbots into verifiable physical and documentary auditing creates durable value across construction, insurance, journalism, supply chain, and legal compliance.
+
+1. **Camera Clock Drift & Video Continuity Audits (Optical/Audio ENF + FFprobe PTS):** Correlate indoor lighting flicker or audio hum against historical power-grid frequency feeds (`scipy`, `librosa`, UK NESO, Zenodo ENF) alongside `ffprobe` packet-timestamp continuity checks.
+2. **Construction, Roofing & Insurance Photo Chronolocation (`bellingcat/ShadowFinder` + Solar Math + Weather Archive):** Verify outdoor claim or jobsite photos by matching shadow angles against solar azimuth/elevation and Open-Meteo historical hourly rain/cloud records.
+3. **Invoice, Bid & Procurement Fraud Screening (Benford's Law + Split-PO Detectors):** Run `python3 tools/forensic_signal_verifier.py --op benford` over vendor invoices or municipal bids to flag nonconforming first-digit MAD anomalies, round-number clustering, and threshold-splitting.
+4. **Cryptographic Media Provenance & Tamper Triage (`contentauth/c2pa-rs` + `exiftool` + `GuidoBartoli/sherloq`):** Verify C2PA Content Credentials chains, camera EXIF/MP4 atom consistency, and Error Level Analysis / JPEG quantization ghosts.
+5. **Supply-Chain, Yard & Land-Use Verification via Satellite STAC (`pystac-client` + `rasterio` + Sentinel-2):** Confirm construction progress, gravel/aggregate yard expansion, or storm damage across multi-date 10m optical imagery at $0.
+6. **Backdated Contract & PDF Incremental-Edit Forensics (`qpdf` + `pdfminer.six`):** Inspect raw PDF object streams, incremental save revisions, embedded font creation metadata, and mismatched producer versions.
+7. **Webpage & Claim History Verification (Wayback CDX API + `bellingcat/auto-archiver`):** Prove what a vendor's pricing page, licence registry, or policy document actually stated on a past date with SHA-256 WARC receipts.
+8. **Acoustic & Machinery Fault/Splice Detection (`librosa` + `scipy`):** Spot audio splice discontinuities via background noise-floor shifts or detect bearing/HVAC compressor wear via spectral harmonics.
+9. **Multi-Document Contradiction & Timeline Synthesis (`log2timeline/plaso` + `multihop-contradiction-verifier`):** Merge disparate logs, filings, and statements into one unified super-timeline that surfaces impossible date/location overlaps automatically.
+10. **Strict Epistemic Discipline (AI Proposes, Deterministic Math + Independent Review Confirms):** Always label findings with scope, sample size, and confidence (0-100); distinguish measurement discrepancies (e.g., clock offset) from unverified intent claims.

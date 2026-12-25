@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "forensic_osm_nominatim_status",
+  "title": "OpenStreetMap Nominatim Geocoding & Place-Verification API",
+  "pulse_track": "forensic_corroboration",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://nominatim.openstreetmap.org/search?q=Washington+DC&format=json&limit=1",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://nominatim.openstreetmap.org/search?q=Washington+DC&format=json&limit=1",
+      "headers": {
+        "User-Agent": "TeleionForensicSignalVerifier/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "category": "geospatial_verify"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

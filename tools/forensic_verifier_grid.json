@@ -1,0 +1,101 @@
+{
+  "schema_version": "teleion.forensic_verifier_grid.v1",
+  "grid_id": "universal_deterministic_forensic_signal_verifier",
+  "description": "Configuration settings grid governing ENF sliding Pearson cross-correlation, Benford first-digit forensic conformity thresholds, spherical-astronomy solar shadow chronolocation constants, and live Open-Meteo historical weather corroboration.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 12
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 8192,
+      "high": 524288,
+      "default": 131072
+    },
+    "min_overlap_samples": {
+      "type": "integer_range",
+      "low": 5,
+      "high": 1000,
+      "default": 20
+    },
+    "max_hourly_rows": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 24,
+      "default": 12
+    },
+    "round_decimals": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 6,
+      "default": 4
+    },
+    "json_indent": {
+      "type": "integer_range",
+      "low": 0,
+      "high": 4,
+      "default": 2
+    }
+  },
+  "constraints": [
+    "request_timeout_seconds < max_response_bytes",
+    "min_overlap_samples >= 5"
+  ],
+  "math_constants": {
+    "digits_range": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "benford_base": 10.0,
+    "mad_close_max": 0.006,
+    "mad_acceptable_max": 0.012,
+    "mad_marginal_max": 0.015,
+    "half_circle_deg": 180.0,
+    "full_circle_deg": 360.0,
+    "days_per_year": 365.0,
+    "solstice_offset_days": 81.0,
+    "axial_tilt_deg": 23.44,
+    "solar_noon_hours": 12.0,
+    "deg_per_hour": 15.0,
+    "minutes_per_hour": 60.0,
+    "seconds_per_hour": 3600.0,
+    "eot_b_coeff": 9.87,
+    "eot_sin_coeff": 7.53,
+    "eot_cos_coeff": 1.5,
+    "two_factor": 2.0,
+    "min_elevation_deg": 0.5,
+    "eps": 1e-12
+  },
+  "demo_enf": {
+    "nominal_hz": 60.0,
+    "ref_len": 360,
+    "clip_len": 120,
+    "true_offset": 135,
+    "drift_amp_a": 0.032,
+    "drift_amp_b": 0.019,
+    "drift_amp_c": 0.011,
+    "period_a": 37.0,
+    "period_b": 19.0,
+    "period_c": 7.0,
+    "clip_noise_amp": 0.002,
+    "clip_noise_period": 5.0
+  },
+  "defaults": {
+    "lat": 40.7128,
+    "lon": -74.006
+  },
+  "user_agent": "TeleionForensicSignalVerifier/1.0 (+https://intel.teleionlabs.com)",
+  "endpoints": {
+    "open_meteo_archive": "https://archive-api.open-meteo.com/v1/archive?latitude={lat}&longitude={lon}&start_date={date}&end_date={date}&hourly=temperature_2m,precipitation,cloud_cover,wind_speed_10m&timezone=UTC"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "forensic_aws_earth_search_sentinel2_stac",
+  "title": "AWS Earth Search Sentinel-2 L2A Satellite Imagery STAC API (10m Optical)",
+  "pulse_track": "forensic_corroboration",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a",
+      "headers": {
+        "User-Agent": "TeleionForensicSignalVerifier/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "category": "satellite_eo"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

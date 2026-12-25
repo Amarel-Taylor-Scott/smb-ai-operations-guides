@@ -1,0 +1,33 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "forensic_zenodo_enf_datasets_api",
+  "title": "Zenodo Open Science API Search for Electric Network Frequency (ENF) Grid Datasets",
+  "pulse_track": "forensic_corroboration",
+  "feed_format": "json_api",
+  "cadence": "on_demand",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://zenodo.org/api/records?q=%22Electric+Network+Frequency%22+OR+%22power+grid+frequency%22&size=3",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://zenodo.org/api/records?q=%22Electric+Network+Frequency%22+OR+%22power+grid+frequency%22&size=3",
+      "headers": {
+        "User-Agent": "TeleionForensicSignalVerifier/1.0"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "category": "grid_enf_data"
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}
