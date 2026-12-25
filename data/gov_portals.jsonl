@@ -1,0 +1,12 @@
+{"jurisdiction": "US-CA", "agency": "Contractors State License Board (CSLB)", "purpose": "Verify contractor license, bond, and workers comp", "url": "https://www.cslb.ca.gov/"}
+{"jurisdiction": "US-TX", "agency": "Texas Dept. of Licensing and Regulation (TDLR)", "purpose": "Verify HVAC, electrical, and trade licenses", "url": "https://www.tdlr.texas.gov/"}
+{"jurisdiction": "US-FL", "agency": "Florida DBPR", "purpose": "Verify construction industry (CILB) contractor licenses", "url": "https://www.myfloridalicense.com/"}
+{"jurisdiction": "US-WA", "agency": "Washington Dept. of Labor & Industries (L&I)", "purpose": "Verify contractor registration, surety bond, insurance, workers comp", "url": "https://www.lni.wa.gov/"}
+{"jurisdiction": "US-AZ", "agency": "Arizona Registrar of Contractors (ROC)", "purpose": "Verify residential, commercial, and dual contractor licenses", "url": "https://roc.az.gov/"}
+{"jurisdiction": "US-NC", "agency": "NC Licensing Board for General Contractors", "purpose": "Verify general contractor tier and project dollar limits", "url": "https://portal.nclbgc.org/"}
+{"jurisdiction": "US-VA", "agency": "Virginia DPOR License Lookup", "purpose": "Verify Class A, B, and C contractor licenses", "url": "https://www.dpor.virginia.gov/LicenseLookup"}
+{"jurisdiction": "US-FED", "agency": "Small Business Administration (SBA)", "purpose": "SBA 7(a), 504, and Microloan up to $50,000 programs", "url": "https://www.sba.gov/funding-programs/loans"}
+{"jurisdiction": "US-FED", "agency": "USDA Rural Energy for America (REAP)", "purpose": "Rural small business energy efficiency and renewable grants/loans", "url": "https://www.rd.usda.gov/programs-services/energy-programs/rural-energy-america-program-renewable-energy-systems-energy-efficiency-improvement-guaranteed-loans"}
+{"jurisdiction": "US-FED", "agency": "SAM.gov Contract Opportunities", "purpose": "Federal construction, maintenance, and local facility bid solicitations", "url": "https://sam.gov/"}
+{"jurisdiction": "US-FED", "agency": "FMCSA ELD Registry", "purpose": "Verify active compliant trucking electronic logging devices", "url": "https://eld.fmcsa.dot.gov/List"}
+{"jurisdiction": "US-FED", "agency": "DSIRE Energy Incentives Database", "purpose": "Lookup utility, state, and federal commercial HVAC and energy rebates by ZIP", "url": "https://www.dsireusa.org/"}

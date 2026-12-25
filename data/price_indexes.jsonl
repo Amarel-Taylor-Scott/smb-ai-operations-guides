@@ -1,0 +1,6 @@
+{"series_id": "EIA_GASDESW", "name": "US Weekly On-Highway Diesel Price", "cadence": "weekly", "trades": ["trucking", "field-service", "landscaping"], "url": "https://www.eia.gov/petroleum/gasdiesel/"}
+{"series_id": "FRED:GASDESW", "name": "US Weekly Diesel (FRED downloadable CSV/JSON)", "cadence": "weekly", "trades": ["trucking", "field-service", "landscaping"], "url": "https://fred.stlouisfed.org/series/GASDESW"}
+{"series_id": "FRED:WPU081", "name": "PPI Lumber and Wood Products", "cadence": "monthly", "trades": ["construction", "remodeling", "roofing"], "url": "https://fred.stlouisfed.org/series/WPU081"}
+{"series_id": "FRED:WPU0811", "name": "PPI Softwood Lumber", "cadence": "monthly", "trades": ["framing", "remodeling", "construction"], "url": "https://fred.stlouisfed.org/series/WPU0811"}
+{"series_id": "FRED:WPUSI019011", "name": "PPI Copper and Brass Mill Shapes", "cadence": "monthly", "trades": ["plumbing", "electrical", "hvac"], "url": "https://fred.stlouisfed.org/series/WPUSI019011"}
+{"series_id": "FRED:PCOPPUSDM", "name": "Global Price of Copper", "cadence": "monthly", "trades": ["electrical", "hvac", "plumbing"], "url": "https://fred.stlouisfed.org/series/PCOPPUSDM"}
