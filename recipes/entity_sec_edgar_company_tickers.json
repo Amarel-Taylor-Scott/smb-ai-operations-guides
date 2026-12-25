@@ -1,0 +1,37 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "entity_sec_edgar_company_tickers",
+  "title": "SEC EDGAR Official US Public Company Tickers & CIK Directory (Zero-Key JSON)",
+  "pulse_track": "entity_registry",
+  "feed_format": "json_api",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://www.sec.gov/files/company_tickers.json",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://www.sec.gov/files/company_tickers.json",
+      "headers": {
+        "User-Agent": "TeleionLabsResearch/1.0 (https://intel.teleionlabs.com)"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "cik_str",
+      "ticker",
+      "title"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

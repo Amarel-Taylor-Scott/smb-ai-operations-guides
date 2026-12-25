@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "entity_propublica_nonprofit_990_api",
+  "title": "ProPublica Nonprofit Explorer IRS Form 990 Public Entity API (Zero-Key JSON)",
+  "pulse_track": "entity_registry",
+  "feed_format": "json_api",
+  "cadence": "weekly",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=habitat+for+humanity",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://projects.propublica.org/nonprofits/api/v2/search.json?q=habitat+for+humanity",
+      "headers": {
+        "User-Agent": "TeleionLabsResearch/1.0 (https://intel.teleionlabs.com)"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "organizations[].ein",
+      "organizations[].name",
+      "organizations[].city",
+      "organizations[].state"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

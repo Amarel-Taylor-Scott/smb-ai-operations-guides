@@ -1,0 +1,94 @@
+{
+  "schema_version": "teleion.entity_scout_grid.v1",
+  "grid_id": "universal_entity_and_repo_scout",
+  "description": "Configuration settings grid governing timeouts, byte caps, item limits, and sanitization bounds for public entity registry and repository scouting.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 12
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 16384,
+      "high": 1048576,
+      "default": 262144
+    },
+    "max_results": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 25,
+      "default": 5
+    },
+    "max_title_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 136
+    },
+    "max_text_chars": {
+      "type": "integer_range",
+      "low": 180,
+      "high": 1200,
+      "default": 640
+    },
+    "max_short_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 132
+    },
+    "default_confidence_level": {
+      "type": "integer_range",
+      "low": 50,
+      "high": 95,
+      "default": 90
+    }
+  },
+  "constraints": [
+    "max_short_chars <= max_title_chars",
+    "max_title_chars < max_text_chars"
+  ],
+  "modes": [
+    "gleif",
+    "nonprofit",
+    "fdic",
+    "launch_hn",
+    "github_topic"
+  ],
+  "user_agent": "TeleionLabsResearch/1.0 (https://intel.teleionlabs.com)",
+  "endpoints": {
+    "gleif": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D={query}&page%5Bsize%5D={limit}",
+    "nonprofit": "https://projects.propublica.org/nonprofits/api/v2/search.json?q={query}",
+    "fdic": "https://banks.data.fdic.gov/api/institutions?filters=ACTIVE%3A1&limit={limit}",
+    "launch_hn": "https://hn.algolia.com/api/v1/search_by_date?query=%22Launch+HN%22&tags=story&hitsPerPage={limit}",
+    "github_topic": "https://api.github.com/search/repositories?q={query}&sort=stars&order=desc&per_page={limit}"
+  },
+  "invisible_unicode_ranges": [
+    [
+      8203,
+      8204
+    ],
+    [
+      8206,
+      8207
+    ],
+    [
+      8234,
+      8238
+    ],
+    [
+      8288,
+      8303
+    ],
+    [
+      65279,
+      65279
+    ],
+    [
+      917504,
+      917631
+    ]
+  ]
+}

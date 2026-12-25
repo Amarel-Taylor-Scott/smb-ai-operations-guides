@@ -1,0 +1,38 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "entity_hn_launch_startups_api",
+  "title": "Hacker News Launch HN Live New Startups & SaaS Launches API (Zero-Key Algolia JSON)",
+  "pulse_track": "entity_registry",
+  "feed_format": "json_api",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://hn.algolia.com/api/v1/search_by_date?query=%22Launch+HN%22&tags=story&hitsPerPage=5",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?query=%22Launch+HN%22&tags=story&hitsPerPage=5",
+      "headers": {
+        "User-Agent": "TeleionLabsResearch/1.0 (https://intel.teleionlabs.com)"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "hits[].title",
+      "hits[].url",
+      "hits[].points",
+      "hits[].created_at"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}

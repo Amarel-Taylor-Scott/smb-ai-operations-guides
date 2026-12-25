@@ -8,11 +8,11 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_85_guides_and_24_templates_indexed_and_clean():
+def test_all_93_guides_and_28_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
     templates = sorted((ROOT / "templates").rglob("*.md"))
-    assert len(guides) == 85, f"expected 85 guides, found {len(guides)}"
-    assert len(templates) == 24, f"expected 24 Grok Bot templates, found {len(templates)}"
+    assert len(guides) == 93, f"expected 93 guides, found {len(guides)}"
+    assert len(templates) == 28, f"expected 28 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides + templates:
         rel = str(g.relative_to(ROOT))
@@ -25,10 +25,13 @@ def test_all_85_guides_and_24_templates_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_14_jsonl_datasets_valid():
+def test_all_17_jsonl_datasets_valid():
     specs = [
+        ("github_business_systems_56.jsonl", 56, "url"),
+        ("entity_archetype_stacks_8.jsonl", 8, "archetype_id"),
+        ("public_company_sec_benchmarks.jsonl", 8, "sec_url"),
         ("bluecollar_trades_catalog_40.jsonl", 40, "guide"),
-        ("grok_bot_templates.jsonl", 24, "file"),
+        ("grok_bot_templates.jsonl", 28, "file"),
         ("daily_ai_timeseries_cpu_feeds.jsonl", 22, "url"),
         ("marketing_creator_community_sources.jsonl", 15, "url"),
         ("timeseries_and_cpu_llm_reference_catalog.jsonl", 14, "url"),
@@ -36,7 +39,7 @@ def test_all_14_jsonl_datasets_valid():
         ("bluecollar_lead_search_tools.jsonl", 12, "url"),
         ("software_pricing.jsonl", 75, "url"),
         ("state_contractor_boards_50.jsonl", 52, "url"),
-        ("portal_recipes_index.jsonl", 55, "target_url"),
+        ("portal_recipes_index.jsonl", 61, "target_url"),
         ("gov_portals.jsonl", 12, "url"),
         ("price_indexes.jsonl", 6, "url"),
         ("hidden_traps.jsonl", 22, "url"),
@@ -53,13 +56,15 @@ def test_all_14_jsonl_datasets_valid():
             val = r.get(key, "")
             if "url" in key:
                 assert val.startswith("https://"), f"{name}: bad url {val}"
+            elif key == "archetype_id":
+                assert bool(val)
             else:
                 assert (ROOT / val).is_file(), f"{name}: missing file {val}"
 
 
-def test_all_55_deterministic_recipes_valid_and_anti_captcha_safe():
+def test_all_61_deterministic_recipes_valid_and_anti_captcha_safe():
     files = sorted((ROOT / "recipes").glob("*.json"))
-    assert len(files) == 55, f"expected 55 recipes, got {len(files)}"
+    assert len(files) == 61, f"expected 61 recipes, got {len(files)}"
     for fp in files:
         obj = json.loads(fp.read_text(encoding="utf-8"))
         assert obj["schema_version"] == "teleion.web_action_recipe.v1"

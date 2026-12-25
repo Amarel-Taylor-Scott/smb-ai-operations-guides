@@ -1,0 +1,37 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "entity_gleif_lei_global_registry",
+  "title": "GLEIF Global Legal Entity Identifier (LEI) Corporate Registry API (Zero-Key JSON)",
+  "pulse_track": "entity_registry",
+  "feed_format": "json_api",
+  "cadence": "daily",
+  "tier": "tier_0_api_or_feed",
+  "target_url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Shopify&page%5Bsize%5D=3",
+  "respects_robots_txt": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "captcha_detected_on_probe": false,
+  "auth_required": false,
+  "steps": [
+    {
+      "op": "http_get",
+      "url": "https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Shopify&page%5Bsize%5D=3",
+      "headers": {
+        "User-Agent": "TeleionLabsResearch/1.0 (https://intel.teleionlabs.com)"
+      },
+      "expect_status": 200
+    }
+  ],
+  "extract": {
+    "format": "json_api",
+    "fields": [
+      "data[].id",
+      "data[].attributes.entity.legalName",
+      "data[].attributes.entity.jurisdiction"
+    ]
+  },
+  "verify": {
+    "probed_at_utc": "2026-12-25",
+    "http_status": 200,
+    "zero_key_verified": true
+  }
+}
