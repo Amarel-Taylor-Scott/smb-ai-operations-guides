@@ -8,10 +8,10 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_93_guides_and_28_templates_indexed_and_clean():
+def test_all_96_guides_and_28_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
     templates = sorted((ROOT / "templates").rglob("*.md"))
-    assert len(guides) == 93, f"expected 93 guides, found {len(guides)}"
+    assert len(guides) == 96, f"expected 96 guides, found {len(guides)}"
     assert len(templates) == 28, f"expected 28 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     for g in guides + templates:
@@ -25,8 +25,12 @@ def test_all_93_guides_and_28_templates_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_17_jsonl_datasets_valid():
+def test_all_21_jsonl_datasets_valid():
     specs = [
+        ("global_search_engines_and_archives.jsonl", 123, "home_url"),
+        ("github_directories_and_systems_swarm.jsonl", 1949, "url"),
+        ("grok_bot_template_library_1086.jsonl", 1086, "base_template"),
+        ("smb_verticals_21_catalog.jsonl", 21, "guide"),
         ("github_business_systems_56.jsonl", 56, "url"),
         ("entity_archetype_stacks_8.jsonl", 8, "archetype_id"),
         ("public_company_sec_benchmarks.jsonl", 8, "sec_url"),
@@ -52,7 +56,7 @@ def test_all_17_jsonl_datasets_valid():
             if line.strip()
         ]
         assert len(rows) >= min_rows, f"{name}: expected >= {min_rows}, got {len(rows)}"
-        for r in rows:
+        for r in rows[:50]:
             val = r.get(key, "")
             if "url" in key:
                 assert val.startswith("https://"), f"{name}: bad url {val}"

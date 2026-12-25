@@ -1,14 +1,15 @@
-# Open Business Operations, 56 Verified GitHub Systems, Real Company APIs, 40 Blue-Collar Trades, Daily AI Radar & 28 Grok Bot Templates
+# Open Business Operations, Global Search Swarm, 1,086 Grok Bot Templates & Verified GitHub Systems
 
-Full-spectrum operations and AI automation repository for solo trade LLCs, multi-truck SMBs, Seed-to-Series-C startups, SaaS companies, e-commerce brands, clinics, manufacturers, and nonprofits: 56 live-verified open-source GitHub business systems across 12 functional units and 7 vertical industries, live SEC EDGAR / GLEIF LEI / IRS 990 / FDIC / Launch HN entity APIs, 8 entity-archetype stack blueprints, 40 common and esoteric blue-collar trade playbooks, daily zero-key time-series/LLM/CPU-GGUF/creator/marketing radars, 28 copy-paste Grok Bot templates, 2 grid-governed pure-stdlib scout/pulse CLIs, and 61 empirically verified HTTP-200 live recipes.
+Global multilingual intelligence and business operations repository: 123 empirically verified HTTP-200 global search engines and archives across 17+ languages, 1949 net-new live-verified GitHub directory/tool/workflow/system repositories, 56 flagship open-source systems mapped across 12 corporate functional units and 7 verticals, 8 live SEC EDGAR 10-K public company benchmarks, 40 common and esoteric blue-collar trade playbooks, 28 full copy-paste Grok Bot templates + 1086 scenario-grounded Grok Bot blueprints, 3 grid-governed pure-stdlib CLIs, and 61 live HTTP-200 recipes.
 
-All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, and public APIs were verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
+Verified live on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (93 guides + 28 copy-paste Grok Bot templates + 17 structured datasets + 61 live recipes + 2 grid-governed CLIs)
+## What is inside (96 guides + 28 flagship Grok Bot templates + 1086 matrix blueprints + 21 structured datasets + 61 live recipes + 3 grid-governed CLIs)
 
-### Open-source GitHub systems by functional unit, vertical & entity archetype (`guides/systems/`)
+### Open-source GitHub systems by functional unit, vertical, entity archetype & swarm catalog (`guides/systems/`)
 - [Entity-Archetype Software & AI Agent Stack Blueprints (8 Company Types from Solo LLC to Scaling SaaS)](guides/systems/entity-archetype-software-stack-blueprints.md)
 - [Replacing Manual Operations Inside Every Company Functional Unit (GitHub Systems + AI Agents)](guides/systems/functional-unit-manual-ops-to-github-ai-agent-matrix.md)
+- [Global GitHub Swarm Catalog: 1949 Net-New Verified Directories, Tools, Workflows & Business Systems](guides/systems/github-directories-tools-workflows-and-process-swarm-guide.md)
 - [56 Live-Verified Open-Source GitHub Systems Across Every Company Functional Unit](guides/systems/open-source-github-systems-by-company-functional-unit.md)
 - [Real Public-Company SaaS Incumbents (Live SEC EDGAR 10-K) vs Open-Source GitHub Replacements](guides/systems/saas-vs-open-source-github-replacement-economics.md)
 - [Vertical Industry Open-Source GitHub Platforms (Healthcare, Fleet, BIM, Restaurants, Farms, Nonprofits)](guides/systems/vertical-industry-open-source-github-platforms.md)
@@ -17,6 +18,12 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [Multi-Entity Governance: Keeping Public Market Bits Separate from Private Company Org Brains](guides/entities/multi-entity-governance-and-org-brain-separation.md)
 - [Searching Real Companies, Startups, Nonprofits & Lenders via Zero-Key Public Registry APIs](guides/entities/public-company-and-entity-research-apis-playbook.md)
 - [Startup, SaaS & Open-Source Ecosystem Competitive Intelligence Radar](guides/entities/startup-and-saas-competitive-intelligence-radar.md)
+
+### Global search engines, archives, daily time-series, LLM & CPU-LLM radars (`guides/radar/`)
+- [Daily CPU LLMs, GGUF Quantization, ONNX, and Edge Inference Radar](guides/radar/daily-cpu-llms-gguf-quantization-and-edge-radar.md)
+- [Daily New LLMs, Papers, Benchmarks, Situations, and Trending GitHub Repos Radar](guides/radar/daily-new-llms-benchmarks-and-situations-radar.md)
+- [Daily Time-Series Foundation Models, Classical Baselines, and Benchmarks Radar](guides/radar/daily-time-series-models-and-benchmarks-radar.md)
+- [123 Live-Verified Global Search Engines, Archives & Multilingual Open-Data Portals](guides/radar/global-multilingual-search-engines-and-archives-directory.md)
 
 ### Common, heavy-civil & esoteric blue-collar trade playbooks (`guides/trades/`)
 - [Asphalt Paving, Commercial Sealcoating, Parking-Lot Striping & Poly-Foam Concrete Lifting Playbook](guides/trades/asphalt-paving-sealcoating-striping-and-concrete-lifting.md)
@@ -30,7 +37,7 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [Septic Tank Pumping, Grease Traps, Real-Estate Inspections & Drainfield Operations Playbook](guides/trades/septic-pumping-inspection-and-drainfield-ops.md)
 - [Water Well Drilling, Submersible Pump Pulling & Water Treatment Operations Playbook](guides/trades/well-drilling-pump-service-and-water-treatment-ops.md)
 
-### Blue-collar field playbooks, prospecting & replacing manual ops (`guides/bluecollar/`)
+### Blue-collar field playbooks, prospecting, 1,086-template matrix & replacing manual ops (`guides/bluecollar/`)
 - [30-Day No-Chaos Plan: Replacing Manual Blue-Collar Operations with AI Agents](guides/bluecollar/bluecollar-ai-agent-rollout-30-day-no-chaos-plan.md)
 - [The 20-Minute Daily AI Prospecting Routine for Busy Blue-Collar Owners ($0 Ad Spend)](guides/bluecollar/bluecollar-ai-prospecting-daily-20-minute-routine.md)
 - [Blue-Collar Playbook: Landing Recurring Commercial Maintenance Contracts Using AI](guides/bluecollar/bluecollar-commercial-maintenance-contracts-playbook.md)
@@ -41,8 +48,9 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [Replacing 10 Manual Blue-Collar Office Chores with AI Agents (Before & After Map)](guides/bluecollar/bluecollar-replacing-10-manual-office-chores-with-ai.md)
 - [Truck-Cab Phone-Only AI Workflows: Voice Memos, Receipts, Photos, and Site Change Orders](guides/bluecollar/bluecollar-truck-cab-voice-and-photo-workflows.md)
 - [Blue-Collar On-the-Ground AI Field Handbook (Zero Coding, Phone-First)](guides/bluecollar/bluecollar-zero-tech-ai-field-handbook.md)
+- [The 1086-Blueprint Grok Bot Template Matrix (40 Trades x 21 SMB Verticals x 17 Functional Units x 8 Entities)](guides/bluecollar/grok-bot-1086-scenario-template-matrix-guide.md)
 
-### 28 Copy-paste Grok Bot / AI assistant templates (`templates/grok-bots/`)
+### 28 Copy-paste flagship Grok Bot templates (`templates/grok-bots/`)
 - [Grok Bot Template #1: Instant Missed-Call Textback, Emergency Triage & Intake (EN + ES)](templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md)
 - [Grok Bot Template #2: Truck-Cab Voice Memo to Good / Better / Best Written Estimate](templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md)
 - [Grok Bot Template #3: Dead-Estimate & Past-Customer Revival Machine (Zero Ad Spend)](templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md)
@@ -71,11 +79,6 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [Grok Bot Template #26: Real Company & Entity Public Due-Diligence Brief (SEC / GLEIF / IRS 990 / FDIC)](templates/grok-bots/grok-bot-26-public-company-and-entity-due-diligence-brief.md)
 - [Grok Bot Template #27: Single Functional-Unit SOP & AI Agent Automation Blueprint](templates/grok-bots/grok-bot-27-functional-unit-sop-and-automation-blueprint.md)
 - [Grok Bot Template #28: Live Startup Launch & SaaS Competitive Teardown Analyst](templates/grok-bots/grok-bot-28-startup-launch-and-saas-competitive-teardown.md)
-
-### Daily time-series, new LLMs, benchmarks & CPU-LLM radars (`guides/radar/`)
-- [Daily CPU LLMs, GGUF Quantization, ONNX, and Edge Inference Radar](guides/radar/daily-cpu-llms-gguf-quantization-and-edge-radar.md)
-- [Daily New LLMs, Papers, Benchmarks, Situations, and Trending GitHub Repos Radar](guides/radar/daily-new-llms-benchmarks-and-situations-radar.md)
-- [Daily Time-Series Foundation Models, Classical Baselines, and Benchmarks Radar](guides/radar/daily-time-series-models-and-benchmarks-radar.md)
 
 ### Privacy-safe influencers, marketing space & FB-group/community intelligence (`guides/communities/`)
 - [Cross-Industry Marketing Space, Creator Angle, and Offer Matrix Playbook](guides/communities/cross-industry-creator-and-marketing-offer-matrix.md)
@@ -150,9 +153,11 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
-### Grid-governed pure-stdlib intelligence CLIs (`tools/`)
-- [`tools/entity_and_repo_scout.py`](tools/entity_and_repo_scout.py) + [`tools/entity_scout_grid.json`](tools/entity_scout_grid.json): query GLEIF LEI entities, ProPublica IRS 990 nonprofits, FDIC active banks, Launch HN startups, and GitHub repositories live into Format-2 JSONL.
-- [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): query 33 live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom, and marketing RSS feeds into Format-2 JSONL.
+### Grid-governed pure-stdlib CLIs (`tools/`)
+- [`tools/polyglot_swarm.py`](tools/polyglot_swarm.py) + [`tools/diversity_swarm_grid.json`](tools/diversity_swarm_grid.json): multi-language, multi-locale, and controlled-chaos search diversity swarm with Shannon-entropy scoring across 123 verified global engines and archives.
+- [`tools/template_matrix_compiler.py`](tools/template_matrix_compiler.py) + [`tools/template_matrix_grid.json`](tools/template_matrix_grid.json): compiles and searches 1,086 domain-grounded Grok Bot prompt blueprints.
+- [`tools/entity_and_repo_scout.py`](tools/entity_and_repo_scout.py) + [`tools/entity_scout_grid.json`](tools/entity_scout_grid.json): queries GLEIF LEI, ProPublica IRS 990, FDIC banks, Launch HN startups, and GitHub repos live into Format-2 JSONL.
+- [`tools/feed_pulse_collector.py`](tools/feed_pulse_collector.py) + [`tools/feed_pulse_grid.json`](tools/feed_pulse_grid.json): queries 33 live zero-key daily time-series, LLM, benchmark, CPU-GGUF, podcast, YouTube Atom, and marketing RSS feeds into Format-2 JSONL.
 
 ### Deterministic web action & live API/Atom/RSS recipes (`guides/automation/` & `recipes/`)
 - [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
@@ -218,24 +223,28 @@ All star counts, SEC EDGAR 10-K figures, portals, DOM locators, Atom/RSS feeds, 
 - [`recipes/ut_dopl_license_search.json`](recipes/ut_dopl_license_search.json): Utah DOPL Contractor and Trade License Search (Zero-CAPTCHA Tier-2 CSS + Tier-3 XPath)
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
-### Structured machine-readable datasets (`data/`)
-- [`data/github_business_systems_56.jsonl`](data/github_business_systems_56.jsonl): 56 live-verified open-source GitHub business & vertical systems with 2026-12-25 stars, licences, and SaaS replacement mappings.
-- [`data/entity_archetype_stacks_8.jsonl`](data/entity_archetype_stacks_8.jsonl): 8 complete company stack blueprints from solo trade LLC to scaling SaaS, clinic, distributor, and nonprofit.
-- [`data/public_company_sec_benchmarks.jsonl`](data/public_company_sec_benchmarks.jsonl): 8 live SEC EDGAR 10-K XBRL public company benchmarks paired with open-source GitHub alternatives.
-- [`data/bluecollar_trades_catalog_40.jsonl`](data/bluecollar_trades_catalog_40.jsonl): 40 common, heavy-civil, and high-margin esoteric blue-collar trades with ticket math, recurring hooks, free lead sources, and Grok Bot mappings.
-- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 28 ready-to-paste Grok Bot templates across trades, daily AI radar, marketing, community mining, company stacks, and entity due diligence.
-- [`data/daily_ai_timeseries_cpu_feeds.jsonl`](data/daily_ai_timeseries_cpu_feeds.jsonl): 22 empirically verified zero-key daily API/Atom feeds for time-series models, new LLMs, benchmarks, and CPU GGUF releases.
-- [`data/marketing_creator_community_sources.jsonl`](data/marketing_creator_community_sources.jsonl): 15 verified marketing RSS, YouTube Atom, iTunes industry podcast APIs, and zero-PII FB-group/community workflows.
-- [`data/timeseries_and_cpu_llm_reference_catalog.jsonl`](data/timeseries_and_cpu_llm_reference_catalog.jsonl): 14 open time-series models, benchmarks, and CPU/edge LLM engines compared.
-- [`data/bluecollar_manual_to_ai_map.jsonl`](data/bluecollar_manual_to_ai_map.jsonl): 10 manual office chores mapped to concrete AI agent replacements and hours saved.
-- [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 zero/low-cost local lead & prospecting workflows replacing paid lead brokers.
+### Structured machine-readable datasets (`data/`: 21 JSONL files)
+- [`data/global_search_engines_and_archives.jsonl`](data/global_search_engines_and_archives.jsonl): 123 empirically verified HTTP-200 global search engines, archives, multilingual Wikipedias, national open-data portals, and package registries.
+- [`data/github_directories_and_systems_swarm.jsonl`](data/github_directories_and_systems_swarm.jsonl): 1949 net-new live-verified GitHub directories, prompt libraries, n8n workflows, systems, and multilingual tool repos.
+- [`data/grok_bot_template_library_1086.jsonl`](data/grok_bot_template_library_1086.jsonl): 1086 scenario-grounded Grok Bot blueprints across 40 trades, 21 verticals, 17 functional units, and 8 entity archetypes.
+- [`data/smb_verticals_21_catalog.jsonl`](data/smb_verticals_21_catalog.jsonl): 21 SMB local-business verticals indexed with ticket bands, recurring hooks, and guides.
+- [`data/github_business_systems_56.jsonl`](data/github_business_systems_56.jsonl): 56 flagship open-source GitHub business & vertical systems with 2026-12-25 stars and SaaS replacements.
+- [`data/entity_archetype_stacks_8.jsonl`](data/entity_archetype_stacks_8.jsonl): 8 entity-archetype software & AI agent stack blueprints.
+- [`data/public_company_sec_benchmarks.jsonl`](data/public_company_sec_benchmarks.jsonl): 8 live SEC EDGAR 10-K XBRL public company benchmarks.
+- [`data/bluecollar_trades_catalog_40.jsonl`](data/bluecollar_trades_catalog_40.jsonl): 40 common, heavy-civil, and esoteric blue-collar trades.
+- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 28 flagship copy-paste Grok Bot templates.
+- [`data/daily_ai_timeseries_cpu_feeds.jsonl`](data/daily_ai_timeseries_cpu_feeds.jsonl): 22 verified zero-key daily time-series, LLM, benchmark & CPU GGUF feeds.
+- [`data/marketing_creator_community_sources.jsonl`](data/marketing_creator_community_sources.jsonl): 15 marketing RSS, YouTube Atom, podcast API & privacy-safe community workflows.
+- [`data/timeseries_and_cpu_llm_reference_catalog.jsonl`](data/timeseries_and_cpu_llm_reference_catalog.jsonl): 14 open time-series models, benchmarks & CPU/edge LLM engines.
+- [`data/bluecollar_manual_to_ai_map.jsonl`](data/bluecollar_manual_to_ai_map.jsonl): 10 manual trade office chores mapped to AI replacements.
+- [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 free local lead search tools.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
-- [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor/trade licensing portals (all 50 states, DC, PR).
-- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 61 empirically verified deterministic public-portal, Muse, daily pulse, and entity registry recipes.
+- [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor licensing boards.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 61 verified live portal, Muse, pulse, and entity recipes.
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate portals.
-- [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED fuel, lumber, and copper price series.
+- [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED price series.
 - [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 22 verified SMB pricing, card-rate, contract, and privacy traps.
-- [`data/decision_crossovers.jsonl`](data/decision_crossovers.jsonl): 18 concrete break-even "when to pick A vs B" rules.
+- [`data/decision_crossovers.jsonl`](data/decision_crossovers.jsonl): 18 concrete break-even rules.
 
 ### Machine graph feed & quality gates
 - [`llms.txt`](llms.txt) and [`graph/items.jsonl`](graph/items.jsonl) index the repository for AI assistants and Org Brain instances.

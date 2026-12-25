@@ -1,0 +1,107 @@
+{
+  "schema_version": "teleion.diversity_swarm_grid.v1",
+  "grid_id": "polyglot_search_diversity_swarm",
+  "description": "Configuration settings grid governing timeouts, byte caps, chaos sample sizes, entropy floors, and safety sanitization for multi-language, multi-locale, and alternative search engine retrieval.",
+  "axes": {
+    "request_timeout_seconds": {
+      "type": "integer_range",
+      "low": 4,
+      "high": 30,
+      "default": 10
+    },
+    "max_response_bytes": {
+      "type": "integer_range",
+      "low": 8192,
+      "high": 262144,
+      "default": 65536
+    },
+    "sample_engines_per_run": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 32,
+      "default": 8
+    },
+    "default_chaos_seed": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 999999,
+      "default": 42
+    },
+    "max_title_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 134
+    },
+    "max_text_chars": {
+      "type": "integer_range",
+      "low": 160,
+      "high": 1200,
+      "default": 600
+    },
+    "max_worker_threads": {
+      "type": "integer_range",
+      "low": 1,
+      "high": 16,
+      "default": 8
+    },
+    "default_confidence_level": {
+      "type": "integer_range",
+      "low": 50,
+      "high": 95,
+      "default": 85
+    }
+  },
+  "constraints": [
+    "max_title_chars < max_text_chars"
+  ],
+  "modes": [
+    "balanced_locales",
+    "polyglot",
+    "chaos_serendipity",
+    "archive_timemachine"
+  ],
+  "archive_categories": [
+    "archive",
+    "legal",
+    "entity_registry",
+    "regulatory"
+  ],
+  "user_agent": "TeleionPolyglotSwarm/1.0 (+https://intel.teleionlabs.com)",
+  "blocked_private_hosts": [
+    "facebook.com",
+    "x.com",
+    "twitter.com",
+    "linkedin.com",
+    "instagram.com",
+    "tiktok.com",
+    "discord.com",
+    "t.me"
+  ],
+  "invisible_unicode_ranges": [
+    [
+      8203,
+      8204
+    ],
+    [
+      8206,
+      8207
+    ],
+    [
+      8234,
+      8238
+    ],
+    [
+      8288,
+      8303
+    ],
+    [
+      65279,
+      65279
+    ],
+    [
+      917504,
+      917631
+    ]
+  ]
+}

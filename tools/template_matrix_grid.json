@@ -1,0 +1,345 @@
+{
+  "schema_version": "teleion.template_matrix_grid.v1",
+  "grid_id": "universal_scenario_template_compiler",
+  "description": "Configuration settings grid defining operational scenario dimensions, multilingual short-line locales, and character bounds for compiling copy-paste AI assistant prompt blueprints from declarative domain catalogs.",
+  "axes": {
+    "max_title_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 134
+    },
+    "max_short_chars": {
+      "type": "integer_range",
+      "low": 60,
+      "high": 140,
+      "default": 132
+    },
+    "max_prompt_chars": {
+      "type": "integer_range",
+      "low": 200,
+      "high": 1200,
+      "default": 720
+    },
+    "default_setup_minutes": {
+      "type": "integer_range",
+      "low": 2,
+      "high": 30,
+      "default": 5
+    },
+    "default_confidence_level": {
+      "type": "integer_range",
+      "low": 50,
+      "high": 95,
+      "default": 90
+    }
+  },
+  "constraints": [
+    "max_short_chars <= max_title_chars",
+    "max_title_chars < max_prompt_chars"
+  ],
+  "invisible_unicode_ranges": [
+    [
+      8203,
+      8204
+    ],
+    [
+      8206,
+      8207
+    ],
+    [
+      8234,
+      8238
+    ],
+    [
+      8288,
+      8303
+    ],
+    [
+      65279,
+      65279
+    ],
+    [
+      917504,
+      917631
+    ]
+  ],
+  "trade_scenarios": [
+    {
+      "code": "missed-call-intake",
+      "name": "Instant Missed-Call Textback & Emergency Triage (EN/ES)",
+      "base_template": "templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md",
+      "action": "Capture missed calls in 60 seconds, triage safety hazards, disclose trip fees, and book arrival windows"
+    },
+    {
+      "code": "voice-to-estimate",
+      "name": "Field Voice Memo to Good/Better/Best Written Estimate",
+      "base_template": "templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md",
+      "action": "Convert 30-second jobsite voice notes into 3-option quotes with 28-billable-hr margin math and pick-lists"
+    },
+    {
+      "code": "dead-quote-reviver",
+      "name": "Dead-Quote & Past-Customer 9-Word SMS Reviver ($0 Ads)",
+      "base_template": "templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md",
+      "action": "Turn 30-to-365 day unconverted estimates into human 9-word check-in texts without pushy discounts"
+    },
+    {
+      "code": "commercial-b2b-pitch",
+      "name": "Commercial B2B Recurring Maintenance Contract Pitcher",
+      "base_template": "templates/grok-bots/grok-bot-04-commercial-b2b-prospecting-and-pm-pitch.md",
+      "action": "Draft 5-sentence walk-through pitches and 1-page preventive checklists for local commercial accounts"
+    },
+    {
+      "code": "closeout-review-ar",
+      "name": "Job Closeout Summary, 2-Hr Review Link & Overdue Invoice Chaser",
+      "base_template": "templates/grok-bots/grok-bot-05-field-photo-to-job-report-and-invoice-chaser.md",
+      "action": "Deliver plain job summaries, compliant 2-hr Google review texts, and polite Day-7/14/30 A/R nudges"
+    },
+    {
+      "code": "bilingual-crew-dispatch",
+      "name": "Trade-Accurate English <-> Spanish Crew Work-Order Translator",
+      "base_template": "templates/grok-bots/grok-bot-06-spanish-english-crew-dispatcher-translator.md",
+      "action": "Translate job scopes, material lists, and tailgate safety cards accurately between English and field Spanish"
+    },
+    {
+      "code": "supplier-margin-guard",
+      "name": "Wholesale Supplier Quote Comparison & Margin Guardian",
+      "base_template": "templates/grok-bots/grok-bot-07-supplier-quote-checker-and-parts-runner.md",
+      "action": "Compare two distributor quotes line-by-line, catch missing consumables, and enforce gross margin floors"
+    },
+    {
+      "code": "night-shift-office-replacer",
+      "name": "5:30 PM End-of-Day Route, Invoice & Receipt Office Replacer",
+      "base_template": "templates/grok-bots/grok-bot-08-owner-night-shift-office-replacer.md",
+      "action": "Turn messy daily crew texts and receipts into tomorrow's ZIP-clustered route sheet and top 3 owner decisions"
+    },
+    {
+      "code": "flat-rate-pricebook",
+      "name": "Good/Better/Best Flat-Rate Pricebook & Margin Builder",
+      "base_template": "templates/grok-bots/grok-bot-09-hvac-plumbing-flat-rate-book-builder.md",
+      "action": "Build upfront flat-rate repair menus using true gross margin division instead of leaky markup math"
+    },
+    {
+      "code": "weather-route-rescheduler",
+      "name": "Weather/Rain-Delay & Truck-Breakdown Route Rescheduler (EN/ES)",
+      "base_template": "templates/grok-bots/grok-bot-11-lawn-landscaping-rain-delay-route-rescheduler.md",
+      "action": "Re-cluster disrupted stops by ZIP and generate calm EN/ES customer reschedule texts in 90 seconds"
+    },
+    {
+      "code": "scope-creep-change-order",
+      "name": "On-Site Scope-Creep Written SMS Change-Order Shield",
+      "base_template": "templates/grok-bots/grok-bot-14-handyman-remodel-scope-creep-change-order-shield.md",
+      "action": "Convert 'while you are here' extras into friendly 4-line written SMS approvals before extra work begins"
+    },
+    {
+      "code": "local-5around-realtor-gbp",
+      "name": "5-Around Neighbor, 24-Hr Realtor Fast-Lane & GBP Proof Pack",
+      "base_template": "templates/grok-bots/grok-bot-15-zero-tech-smb-prospecting-5around-and-realtor-pack.md",
+      "action": "Generate privacy-safe neighbor cards, local inspector/realtor emails, and weekly Google Business photo captions"
+    },
+    {
+      "code": "callback-preventer-qa",
+      "name": "Pre-Departure Tech Closeout QA & Callback Preventer",
+      "base_template": "templates/grok-bots/grok-bot-16-field-tech-troubleshooting-and-callback-preventer.md",
+      "action": "Verify 5 trade-specific closeout checks and log structured equipment history before leaving the driveway"
+    },
+    {
+      "code": "recurring-compliance-rebooker",
+      "name": "Automated Recurring Maintenance & Compliance Re-Booker",
+      "base_template": "templates/grok-bots/grok-bot-22-septic-well-and-backflow-recurring-reminder-bot.md",
+      "action": "Cluster overdue recurring accounts by ZIP and draft friendly interval/compliance re-booking SMS"
+    },
+    {
+      "code": "b2b-prospecting-and-ops-builder",
+      "name": "Zero-Broker Local Lead Radar & Day-1 AI Operations Plan",
+      "base_template": "templates/grok-bots/grok-bot-23-esoteric-specialty-trade-b2b-prospecting-generator.md",
+      "action": "Map 3 free public lead sources, 5-sentence B2B outreach, and top 3 manual chores to replace first"
+    }
+  ],
+  "vertical_scenarios": [
+    {
+      "code": "instant-inquiry-intake",
+      "name": "Instant Missed-Call / Web-Inquiry Triage & Booking Bot",
+      "base_template": "templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md",
+      "action": "Answer new inquiries in under 60 seconds with upfront policy/pricing clarity and 2-tap booking links"
+    },
+    {
+      "code": "tiered-quote-builder",
+      "name": "Good/Better/Best Customer Proposal & Package Builder",
+      "base_template": "templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md",
+      "action": "Turn consultation notes into 3 clear transparent options with scope boundaries and timelines"
+    },
+    {
+      "code": "inactive-client-revival",
+      "name": "Inactive Customer & Unbooked Inquiry Revival Machine",
+      "base_template": "templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md",
+      "action": "Re-engage 60-to-365 day inactive buyers or unbooked quotes with brief helpful human check-ins"
+    },
+    {
+      "code": "local-b2b-partner-outreach",
+      "name": "Local B2B Partnership & Recurring Retainer Pitcher",
+      "base_template": "templates/grok-bots/grok-bot-04-commercial-b2b-prospecting-and-pm-pitch.md",
+      "action": "Draft concise 5-sentence referral/corporate outreach emails and 1-page partnership briefs"
+    },
+    {
+      "code": "post-visit-review-ar",
+      "name": "Post-Visit Summary, 2-Hr Review Link & Overdue Invoice Bot",
+      "base_template": "templates/grok-bots/grok-bot-05-field-photo-to-job-report-and-invoice-chaser.md",
+      "action": "Automate compliant 2-hour review requests and calm Day-7/14/30 overdue balance nudges"
+    },
+    {
+      "code": "bilingual-staff-sop",
+      "name": "Bilingual English/Spanish Staff Checklist & Onboarding SOP Bot",
+      "base_template": "templates/grok-bots/grok-bot-06-spanish-english-crew-dispatcher-translator.md",
+      "action": "Convert 3-minute owner voice memos into <=12-checkbox bilingual opening/closing/QA cards"
+    },
+    {
+      "code": "vendor-quote-auditor",
+      "name": "Supplier, Software & Vendor Quote Margin Auditor",
+      "base_template": "templates/grok-bots/grok-bot-07-supplier-quote-checker-and-parts-runner.md",
+      "action": "Compare vendor quotes side-by-side and catch hidden card-processing, auto-renewal, or delivery traps"
+    },
+    {
+      "code": "end-of-day-owner-brief",
+      "name": "End-of-Day Schedule, Cashflow & Top-3 Decisions Replacer",
+      "base_template": "templates/grok-bots/grok-bot-08-owner-night-shift-office-replacer.md",
+      "action": "Consolidate daily messages, receipts, and open tasks into a 10-minute evening owner action sheet"
+    },
+    {
+      "code": "privacy-safe-community-miner",
+      "name": "Privacy-Safe Industry Group & Customer Pain-Point Miner",
+      "base_template": "templates/grok-bots/grok-bot-17-facebook-group-and-community-pain-point-miner.md",
+      "action": "Synthesize anonymized customer questions into top 5 unmet needs with automatic zero-PII stripping"
+    },
+    {
+      "code": "creator-content-angle-radar",
+      "name": "Industry Podcast, YouTube & Marketing Signal Tracker",
+      "base_template": "templates/grok-bots/grok-bot-18-influencer-creator-signal-and-content-angle-tracker.md",
+      "action": "Turn public vertical blogs, podcasts, and videos into weekly fair-use trend and content briefs"
+    },
+    {
+      "code": "competitor-offer-matrix",
+      "name": "Local Competitor Offer, Guarantee & Pricing Matrix Builder",
+      "base_template": "templates/grok-bots/grok-bot-20-marketing-space-competitor-offer-and-ad-hook-matrix.md",
+      "action": "Audit 5 public local rivals to spot overcrowded cliches and craft 3 verifiable offer angles"
+    },
+    {
+      "code": "saas-stack-tco-auditor",
+      "name": "Vertical SaaS vs Open-Source GitHub Stack Cost Auditor",
+      "base_template": "templates/grok-bots/grok-bot-25-company-stack-architect-and-saas-replacer.md",
+      "action": "Compare current monthly vertical software bills against open-source GitHub alternatives with honest TCO"
+    }
+  ],
+  "unit_scenarios": [
+    {
+      "code": "dept-sop-automation",
+      "name": "Department 5-Workflow Automation & Human-Gate Blueprint",
+      "base_template": "templates/grok-bots/grok-bot-27-functional-unit-sop-and-automation-blueprint.md",
+      "action": "Map top 5 manual weekly chores to open-source GitHub systems + n8n/Activepieces + manager approval gates"
+    },
+    {
+      "code": "saas-seat-tax-cutover",
+      "name": "Department SaaS Seat-Tax Replacement & 60-Day Cutover Plan",
+      "base_template": "templates/grok-bots/grok-bot-25-company-stack-architect-and-saas-replacer.md",
+      "action": "Calculate payback months and licence/compliance checks for migrating to verified open-source GitHub repos"
+    },
+    {
+      "code": "vendor-due-diligence",
+      "name": "Vendor & Partner Public Registry Due-Diligence Brief",
+      "base_template": "templates/grok-bots/grok-bot-26-public-company-and-entity-due-diligence-brief.md",
+      "action": "Synthesize SEC EDGAR 10-K, GLEIF LEI, IRS 990, or FDIC records into a cited 1-page vendor risk brief"
+    },
+    {
+      "code": "kpi-weekly-digest",
+      "name": "Weekly Department KPI & Exception-Only Executive Brief",
+      "base_template": "templates/grok-bots/grok-bot-08-owner-night-shift-office-replacer.md",
+      "action": "Turn raw BI/CSV exports into 3 core metrics, anomalies, and top 3 leadership decisions only"
+    },
+    {
+      "code": "startup-tool-teardown",
+      "name": "Emerging Startup & Open-Source Tool Competitive Teardown",
+      "base_template": "templates/grok-bots/grok-bot-28-startup-launch-and-saas-competitive-teardown.md",
+      "action": "Compare newly launched tools on Launch HN and GitHub against incumbent department software"
+    },
+    {
+      "code": "ai-release-triage",
+      "name": "Daily AI, Model & Open-Source Release Engineering Triage",
+      "base_template": "templates/grok-bots/grok-bot-19-daily-ai-timeseries-and-cpu-llm-release-analyst.md",
+      "action": "Filter daily GitHub/HF/arXiv updates down to 3 license-safe releases worth testing this week"
+    },
+    {
+      "code": "bilingual-ops-handbook",
+      "name": "Multilingual Department Playbook & Onboarding Translator",
+      "base_template": "templates/grok-bots/grok-bot-06-spanish-english-crew-dispatcher-translator.md",
+      "action": "Keep cross-border operations guides accurate across English and Spanish without mangling technical terms"
+    },
+    {
+      "code": "procurement-quote-audit",
+      "name": "Department Procurement Bid Comparison & Hidden-Fee Guard",
+      "base_template": "templates/grok-bots/grok-bot-07-supplier-quote-checker-and-parts-runner.md",
+      "action": "Audit competing vendor proposals side-by-side to flag missing scope, auto-renewals, and margin leaks"
+    },
+    {
+      "code": "change-request-control",
+      "name": "Scope-Change & Internal Request Written Approval Gate",
+      "base_template": "templates/grok-bots/grok-bot-14-handyman-remodel-scope-creep-change-order-shield.md",
+      "action": "Convert ad-hoc Slack/email scope requests into crisp written impact + budget + timeline sign-offs"
+    },
+    {
+      "code": "closeout-qa-audit",
+      "name": "Pre-Release / Task-Closeout QA & Regression Preventer",
+      "base_template": "templates/grok-bots/grok-bot-16-field-tech-troubleshooting-and-callback-preventer.md",
+      "action": "Run a 5-point closeout verification gate and write clean Org Brain historical records"
+    }
+  ],
+  "entity_scenarios": [
+    {
+      "code": "full-stack-architect",
+      "name": "Full-Company Open-Source + AI Stack Architecture",
+      "base_template": "templates/grok-bots/grok-bot-25-company-stack-architect-and-saas-replacer.md",
+      "action": "Design a cohesive multi-department stack matching headcount, budget, and IT capacity"
+    },
+    {
+      "code": "entity-due-diligence",
+      "name": "Counterparty, Lender & Partner Public Registry Check",
+      "base_template": "templates/grok-bots/grok-bot-26-public-company-and-entity-due-diligence-brief.md",
+      "action": "Verify counterparties across SEC EDGAR, GLEIF LEI, ProPublica 990, and FDIC before signing contracts"
+    },
+    {
+      "code": "dept-automation-roadmap",
+      "name": "90-Day Cross-Department AI Agent Rollout Roadmap",
+      "base_template": "templates/grok-bots/grok-bot-27-functional-unit-sop-and-automation-blueprint.md",
+      "action": "Sequence draft-first AI agents department by department with zero operational chaos"
+    },
+    {
+      "code": "competitive-moat-radar",
+      "name": "Weekly Market, Startup & Competitor Offer Radar",
+      "base_template": "templates/grok-bots/grok-bot-28-startup-launch-and-saas-competitive-teardown.md",
+      "action": "Track competitor pricing moves, Launch HN entrants, and open-source challengers weekly"
+    },
+    {
+      "code": "privacy-safe-voc-engine",
+      "name": "Zero-PII Voice-of-Customer Community Research Engine",
+      "base_template": "templates/grok-bots/grok-bot-17-facebook-group-and-community-pain-point-miner.md",
+      "action": "Convert anonymized buyer community discussions into private product and offer insights"
+    },
+    {
+      "code": "offer-positioning-matrix",
+      "name": "Entity Offer, Guarantee & Proof Positioning Matrix",
+      "base_template": "templates/grok-bots/grok-bot-20-marketing-space-competitor-offer-and-ad-hook-matrix.md",
+      "action": "Differentiate company positioning using verifiable proof and zero-hype plain-English offers"
+    },
+    {
+      "code": "executive-eod-triage",
+      "name": "Executive 15-Minute End-of-Day Exception-Only Triage",
+      "base_template": "templates/grok-bots/grok-bot-08-owner-night-shift-office-replacer.md",
+      "action": "Distill cross-company daily updates into cashflow alerts, blockers, and top 3 leadership decisions"
+    },
+    {
+      "code": "multi-entity-isolation-check",
+      "name": "Multi-Entity Org Brain Scope & Secret-Leak Audit",
+      "base_template": "templates/grok-bots/grok-bot-16-field-tech-troubleshooting-and-callback-preventer.md",
+      "action": "Verify strict isolation between public market bits and private entity/client Org Brain workspaces"
+    }
+  ]
+}
