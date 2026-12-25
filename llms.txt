@@ -1,0 +1,27 @@
+# smb-ai-operations-guides
+
+> Plain-English software pricing comparisons, day-1 AI bot checklists, official government license and grant portals, and weekly input-cost indexes built for small businesses, home-service trades, local clinics, restaurants, and small fleets.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Software pricing and cost benchmarks (guides/pricing/)](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#software-pricing-and-cost-benchmarks-guidespricing): AI Phone Answering and Receptionist Pricing for Service Businesses; Commercial Van, Truck, and Heavy Equipment Rental Rates Compared; Construction Estimating and Job Costing
+- [AI bot setup and trade checklists (guides/checklists/)](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#ai-bot-setup-and-trade-checklists-guideschecklists): Browser Automation Workflows for Small Business Back-Office Tasks; Connecting ChatGPT and Claude to QuickBooks and Google Workspace; Google Business Profile, Local SEO, and
+- [Official portals, grants, rules, and price indexes (guides/portals/)](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#official-portals-grants-rules-and-price-indexes-guidesportals): Commercial Building Permit and Bid Lead Portals for Local Contractors; SBA Loans, Rural Grants, and Local Small Business Rebate Programs; Official State Contractor License Lookup
+- [Structured machine-readable datasets (data/)](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#structured-machine-readable-datasets-data): data/software_pricing.jsonl: 26 verified SMB software pricing records across dispatch, booking, accounting, payroll, POS, ELD, estimating, and helpdesks; data/gov_portals.jsonl:
+- [Machine graph feed](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#machine-graph-feed): llms.txt and graph/items.jsonl provide a structured index so AI assistants and Org Brain instances can retrieve individual guides without downloading the full repository.
+- [Verification](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/README.md#verification): Run pytest -q to verify every guide, JSONL table, URL format, and writing rule.
+
+## Data and settings
+
+- [gov_portals.jsonl](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/data/gov_portals.jsonl): Data file data/gov_portals.jsonl of smb-ai-operations-guides. 12 lines. Fields: jurisdiction, agency, purpose, url.
+- [price_indexes.jsonl](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/data/price_indexes.jsonl): Data file data/price_indexes.jsonl of smb-ai-operations-guides. 6 lines. Fields: series_id, name, cadence, trades, url.
+- [software_pricing.jsonl](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/data/software_pricing.jsonl): Data file data/software_pricing.jsonl of smb-ai-operations-guides. 26 lines. Fields: vendor, category, entry_price, higher_tiers, notes, url, verified_at.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/smb-ai-operations-guides/blob/main/graph/connections.jsonl): what belongs to what
