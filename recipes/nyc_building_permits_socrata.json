@@ -1,0 +1,50 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-nyc-building-permits",
+  "title": "NYC Open Data Building Permits Commercial Lead Query (Tier-0 Socrata JSON)",
+  "trade": "NYC commercial contractors, HVAC, electrical, and plumbing",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "zip_code": "string",
+    "job_type": "A1 | A2 | NB",
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.cityofnewyork.us/resource/ipu4-2q9a.json?zip_code={{zip_code}}&job_type={{job_type}}&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "borough",
+      "house__",
+      "street_name",
+      "zip_code",
+      "job__",
+      "job_type",
+      "self_cert",
+      "community_board"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "borough",
+      "street_name",
+      "job_type"
+    ]
+  }
+}

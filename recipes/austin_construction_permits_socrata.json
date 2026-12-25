@@ -1,0 +1,49 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-austin-construction-permits",
+  "title": "Austin Construction Permits Lead Query (Tier-0 Socrata JSON)",
+  "trade": "Austin HVAC, electrical, plumbing, and commercial contractors",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://data.austintexas.gov/resource/3syk-w9eu.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "work_class": "New | Remodel",
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.austintexas.gov/resource/3syk-w9eu.json?$order=issue_date%20DESC&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "permit_number",
+      "permittype",
+      "permit_type_desc",
+      "permit_class_mapped",
+      "work_class",
+      "permit_location",
+      "description",
+      "issue_date"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "permit_number",
+      "permit_type_desc",
+      "permit_location"
+    ]
+  }
+}

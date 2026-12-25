@@ -1,0 +1,66 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-fmcsa-eld-registry",
+  "title": "FMCSA Registered Trucking ELD Table Extraction (Tier-2 Table ID + Tier-3 XPath)",
+  "trade": "trucking and small fleets",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://eld.fmcsa.dot.gov/List",
+  "locator_tiers": [
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "eld_model_or_provider": "string"
+  },
+  "steps": [
+    {
+      "op": "goto",
+      "url": "https://eld.fmcsa.dot.gov/List",
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "op": "abort_if_detected",
+      "selectors": [
+        "iframe[src*='recaptcha']",
+        "iframe[src*='turnstile']"
+      ],
+      "on_match": "halt_and_handoff_to_human"
+    },
+    {
+      "op": "wait_for",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "table#example.searchable",
+        "xpath": "//table[@id='example']"
+      },
+      "timeout_ms": 15000
+    },
+    {
+      "op": "extract_and_filter",
+      "tier": "tier3_xpath",
+      "row_xpath": "//table[@id='example']//tbody//tr",
+      "filter_contains": "{{eld_model_or_provider}}"
+    }
+  ],
+  "extract": {
+    "mode": "html_table_rows",
+    "table_css": "table#example",
+    "row_xpath": "//table[@id='example']//tbody//tr",
+    "columns": [
+      "model_name",
+      "model_number",
+      "eld_identifier",
+      "software_version",
+      "provider"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_selector_present": "table#example",
+    "min_rows": 1
+  }
+}

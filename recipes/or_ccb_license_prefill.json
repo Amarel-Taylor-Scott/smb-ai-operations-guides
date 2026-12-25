@@ -1,0 +1,68 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-or-ccb-prefill",
+  "title": "Oregon CCB Active Contractor License Pre-Fill with Human CAPTCHA Checkpoint",
+  "trade": "Oregon construction and licensed trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://search.ccb.state.or.us/search/",
+  "locator_tiers": [
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": true,
+  "human_checkpoint_before_submit": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "license_or_name": "string"
+  },
+  "steps": [
+    {
+      "op": "goto",
+      "url": "https://search.ccb.state.or.us/search/",
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "op": "click",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#MainContent_activeToggle_1",
+        "xpath": "//input[@id='MainContent_activeToggle_1' and @value='Active']"
+      }
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#MainContent_searchBox",
+        "xpath": "//input[@id='MainContent_searchBox' or @name='ctl00$MainContent$searchBox']"
+      },
+      "value": "{{license_or_name}}",
+      "clear_first": true
+    },
+    {
+      "op": "human_checkpoint",
+      "reason": "Oregon CCB search page includes anti-bot verification; pause and let the human operator complete verification and click MainContent_submitbtn.",
+      "submit_locator_reference": {
+        "css": "input#MainContent_submitbtn",
+        "xpath": "//input[@id='MainContent_submitbtn']"
+      }
+    }
+  ],
+  "extract": {
+    "mode": "post_human_submit_read",
+    "fields": [
+      "ccb_number",
+      "business_name",
+      "license_status",
+      "endorsements",
+      "bond_expiration",
+      "insurance_expiration"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_selector_present": "input#MainContent_searchBox"
+  }
+}

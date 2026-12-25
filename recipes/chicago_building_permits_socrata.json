@@ -1,0 +1,50 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-chicago-building-permits",
+  "title": "Chicago Building Permits Commercial Lead Query (Tier-0 Socrata JSON)",
+  "trade": "Chicago commercial contractors, remodeling, HVAC, and electrical",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://data.cityofchicago.org/resource/ydr8-5enu.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "permit_type": "PERMIT - NEW CONSTRUCTION | PERMIT - RENOVATION/ALTERATION",
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.cityofchicago.org/resource/ydr8-5enu.json?$order=issue_date%20DESC&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "id",
+      "permit_",
+      "permit_type",
+      "issue_date",
+      "street_number",
+      "street_direction",
+      "street_name",
+      "work_description",
+      "building_fee_paid"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "permit_",
+      "permit_type",
+      "work_description"
+    ]
+  }
+}

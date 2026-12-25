@@ -1,0 +1,48 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-seattle-building-permits",
+  "title": "Seattle Building Permits Lead Query (Tier-0 Socrata JSON)",
+  "trade": "Seattle commercial and residential contractors",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://data.seattle.gov/resource/76t5-zqzr.json",
+  "locator_tiers": [
+    "tier0_json_api"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "permitclassmapped": "Commercial | Residential",
+    "limit": "integer"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.seattle.gov/resource/76t5-zqzr.json?permitclassmapped={{permitclassmapped}}&$limit={{limit}}",
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "permitnum",
+      "permitclassmapped",
+      "permittypedesc",
+      "description",
+      "statuscurrent",
+      "originaladdress1",
+      "originalcity"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_json_array": true,
+    "assert_non_empty_keys": [
+      "permitnum",
+      "permittypedesc",
+      "statuscurrent"
+    ]
+  }
+}

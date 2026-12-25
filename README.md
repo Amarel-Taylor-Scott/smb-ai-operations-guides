@@ -1,10 +1,10 @@
 # Small Business AI & Operations Guides
 
-Plain-English software pricing comparisons, day-1 AI bot checklists, official US government license and grant portals across all 50 states, hidden contract-trap warnings, decision crossovers, and weekly input-cost indexes built for small businesses, trades, clinics, restaurants, shops, and small fleets.
+Plain-English software pricing comparisons, day-1 AI bot checklists, official US government license and grant portals across all 50 states, hidden contract-trap warnings, decision crossovers, deterministic public-portal action recipes, and weekly input-cost indexes built for small businesses, trades, clinics, restaurants, shops, and small fleets.
 
-All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cites its official source URL; see [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
+All prices, portals, DOM locators, and open-data API fields were verified on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (46 guides + 6 structured datasets)
+## What is inside (47 guides + 7 structured datasets + 9 deterministic portal recipes)
 
 ### Core software pricing and cost benchmarks (`guides/pricing/`)
 - [AI Phone Answering and Receptionist Pricing for Service Businesses](guides/pricing/ai-phone-receptionist-service-businesses.md)
@@ -60,17 +60,30 @@ All prices, portals, and benchmarks were verified on 2026-12-25. Every guide cit
 - [Weekly Diesel Fuel, Lumber, Copper, and Material Price Indexes](guides/portals/weekly-fuel-lumber-copper-price-indexes.md)
 - [Wholesale Building Materials and HVAC Equipment Supplier Portals](guides/portals/wholesale-building-and-hvac-supply-portals.md)
 
+### Deterministic web action & public portal recipes (`guides/automation/` & `recipes/`)
+- [Deterministic Web Action & Portal Lookup Recipes (XRef Locator Ladder Standard)](guides/automation/deterministic-web-action-recipes.md)
+- [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
+- [`recipes/tx_tdlr_license_search.json`](recipes/tx_tdlr_license_search.json): Texas TDLR Active HVAC and Electrical License Lookup (Tier-2 CSS + Tier-3 XPath)
+- [`recipes/fmcsa_eld_registry.json`](recipes/fmcsa_eld_registry.json): FMCSA Registered Trucking ELD Table Extraction (Tier-2 Table ID + Tier-3 XPath)
+- [`recipes/ca_cslb_license_prefill.json`](recipes/ca_cslb_license_prefill.json): California CSLB Contractor License Pre-Fill with Human CAPTCHA Checkpoint
+- [`recipes/or_ccb_license_prefill.json`](recipes/or_ccb_license_prefill.json): Oregon CCB Active Contractor License Pre-Fill with Human CAPTCHA Checkpoint
+- [`recipes/nyc_building_permits_socrata.json`](recipes/nyc_building_permits_socrata.json): NYC Open Data Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
+- [`recipes/chicago_building_permits_socrata.json`](recipes/chicago_building_permits_socrata.json): Chicago Building Permits Commercial Lead Query (Tier-0 Socrata JSON)
+- [`recipes/seattle_building_permits_socrata.json`](recipes/seattle_building_permits_socrata.json): Seattle Building Permits Lead Query (Tier-0 Socrata JSON)
+- [`recipes/austin_construction_permits_socrata.json`](recipes/austin_construction_permits_socrata.json): Austin Construction Permits Lead Query (Tier-0 Socrata JSON)
+
 ### Structured machine-readable datasets (`data/`)
-- [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 58 verified 2026 SMB software pricing records across 22+ small business categories.
+- [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 58 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor/trade licensing lookup portals covering all 50 states, DC, and Puerto Rico.
+- [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 9 empirically verified deterministic public-portal action recipes (Tier-0 Socrata JSON + Tier-2/3 CSS/XPath + anti-CAPTCHA checkpoints).
 - [`data/gov_portals.jsonl`](data/gov_portals.jsonl): 12 core federal & state loan, grant, bid, ELD, and rebate lookup portals.
 - [`data/price_indexes.jsonl`](data/price_indexes.jsonl): 6 free EIA and FRED weekly/monthly fuel, lumber, and copper price series.
-- [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 16 verified pricing, card-rate, contract-lease, and compliance traps small businesses watch out for.
-- [`data/decision_crossovers.jsonl`](data/decision_crossovers.jsonl): 12 concrete "when to pick A vs B" software and rental crossover rules.
+- [`data/hidden_traps.jsonl`](data/hidden_traps.jsonl): 16 verified pricing, card-rate, contract-lease, and compliance traps.
+- [`data/decision_crossovers.jsonl`](data/decision_crossovers.jsonl): 12 concrete break-even "when to pick A vs B" rules.
 
 ### Machine graph feed & quality gates
 - [`llms.txt`](llms.txt) and [`graph/items.jsonl`](graph/items.jsonl) provide a structured index for AI assistants and Org Brain instances.
-- `.github/workflows/safety-gate.yml` runs automated secret, local-path, invisible-Unicode, and unit-test checks on every commit and PR.
+- `.github/workflows/safety-gate.yml` enforces automated secret, local-path, invisible-Unicode, recipe-schema, and unit-test checks on every commit and PR.
 
 ## Attribution, Corrections, and Licence
 

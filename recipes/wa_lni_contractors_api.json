@@ -1,0 +1,89 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-wa-lni-contractors",
+  "title": "Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)",
+  "trade": "Washington construction and licensed trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://data.wa.gov/resource/m8qx-ubtq.json",
+  "ui_fallback_url": "https://secure.lni.wa.gov/verify/",
+  "locator_tiers": [
+    "tier0_json_api",
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "contractor_license_number": "string",
+    "business_name": "string"
+  },
+  "steps": [
+    {
+      "op": "http_get",
+      "tier": "tier0_json_api",
+      "url_template": "https://data.wa.gov/resource/m8qx-ubtq.json?$where=contractorlicensenumber='{{contractor_license_number}}'&$limit=5",
+      "timeout_ms": 12000
+    },
+    {
+      "op": "fallback_ui_goto",
+      "tier": "tier2_css_id",
+      "url": "https://secure.lni.wa.gov/verify/"
+    },
+    {
+      "op": "select",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "select#selSearchType",
+        "xpath": "//select[@id='selSearchType' or @name='selSearchType']"
+      },
+      "value": "LicenseId",
+      "available_values": [
+        "Name",
+        "LicenseId",
+        "AccountId",
+        "Ubi"
+      ]
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#txtSearchBy",
+        "xpath": "//input[@id='txtSearchBy']"
+      },
+      "value": "{{contractor_license_number}}",
+      "clear_first": true
+    },
+    {
+      "op": "abort_if_detected",
+      "selectors": [
+        "iframe[src*='recaptcha']",
+        "iframe[src*='turnstile']",
+        ".cf-challenge"
+      ],
+      "on_match": "halt_and_handoff_to_human"
+    }
+  ],
+  "extract": {
+    "mode": "json_fields",
+    "fields": [
+      "businessname",
+      "contractorlicensenumber",
+      "contractorlicensetypecodedesc",
+      "city",
+      "state",
+      "zip",
+      "licenseeffectivedate",
+      "licenseexpirationdate"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_non_empty_keys": [
+      "contractorlicensenumber",
+      "licenseexpirationdate"
+    ]
+  }
+}

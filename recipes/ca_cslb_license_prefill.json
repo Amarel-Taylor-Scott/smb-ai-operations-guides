@@ -1,0 +1,61 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-ca-cslb-prefill",
+  "title": "California CSLB Contractor License Pre-Fill with Human CAPTCHA Checkpoint",
+  "trade": "California construction and licensed trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx",
+  "locator_tiers": [
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": true,
+  "human_checkpoint_before_submit": true,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "license_number": "string",
+    "business_name": "string"
+  },
+  "steps": [
+    {
+      "op": "goto",
+      "url": "https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx",
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input#MainContent_LicNo",
+        "xpath": "//input[@id='MainContent_LicNo' or @name='ctl00$MainContent$LicNo']"
+      },
+      "value": "{{license_number}}",
+      "clear_first": true
+    },
+    {
+      "op": "human_checkpoint",
+      "reason": "CSLB page includes anti-bot verification; pause and let the human operator verify and click MainContent_Contractor_License_Number_Search in a visible browser window.",
+      "submit_locator_reference": {
+        "css": "input#MainContent_Contractor_License_Number_Search",
+        "xpath": "//input[@id='MainContent_Contractor_License_Number_Search']"
+      }
+    }
+  ],
+  "extract": {
+    "mode": "post_human_submit_read",
+    "fields": [
+      "license_number",
+      "business_name",
+      "status",
+      "classifications",
+      "bond_status",
+      "workers_comp_status"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_selector_present": "input#MainContent_LicNo"
+  }
+}

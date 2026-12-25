@@ -1,0 +1,102 @@
+{
+  "schema_version": "teleion.web_action_recipe.v1",
+  "id": "recipe-tx-tdlr-license",
+  "title": "Texas TDLR Active HVAC and Electrical License Lookup (Tier-2 CSS + Tier-3 XPath)",
+  "trade": "Texas HVAC and electrical trades",
+  "verified_at": "2026-12-25",
+  "rights_class": "public_domain_gov",
+  "target_url": "https://www.tdlr.texas.gov/LicenseSearch/",
+  "locator_tiers": [
+    "tier2_css_id",
+    "tier3_xpath"
+  ],
+  "captcha_detected_on_probe": false,
+  "captcha_policy": "halt_and_handoff_to_human",
+  "respects_robots_txt": true,
+  "inputs": {
+    "license_type": "A/C Contractor | Electrician | ALL",
+    "license_number": "string",
+    "business_or_name": "string"
+  },
+  "steps": [
+    {
+      "op": "goto",
+      "url": "https://www.tdlr.texas.gov/LicenseSearch/",
+      "wait_until": "domcontentloaded"
+    },
+    {
+      "op": "abort_if_detected",
+      "selectors": [
+        "iframe[src*='recaptcha']",
+        "iframe[src*='hcaptcha']",
+        "iframe[src*='turnstile']"
+      ],
+      "on_match": "halt_and_handoff_to_human"
+    },
+    {
+      "op": "select",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "select#SelectStatus",
+        "xpath": "//select[@id='SelectStatus' or @name='tdlr_status']"
+      },
+      "value": "{{license_type}}",
+      "verified_options": [
+        "ALL",
+        "A/C Contractor",
+        "Electrician"
+      ]
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input[name='pht_lic']",
+        "xpath": "//input[@name='pht_lic']"
+      },
+      "value": "{{license_number}}",
+      "clear_first": true
+    },
+    {
+      "op": "fill",
+      "tier": "tier2_css_id",
+      "locators": {
+        "css": "input[name='pht_oth_name']",
+        "xpath": "//input[@name='pht_oth_name']"
+      },
+      "value": "{{business_or_name}}",
+      "clear_first": true
+    },
+    {
+      "op": "submit_form",
+      "tier": "tier3_xpath",
+      "locators": {
+        "css": "form[action*='SearchResultsListBrowse.asp']",
+        "xpath": "//form[contains(@action,'SearchResultsListBrowse.asp')]"
+      }
+    },
+    {
+      "op": "wait_for",
+      "locators": {
+        "css": "table",
+        "xpath": "//table//tr"
+      },
+      "timeout_ms": 15000
+    }
+  ],
+  "extract": {
+    "mode": "html_table_rows",
+    "row_xpath": "//table//tr[td]",
+    "columns": [
+      "license_number",
+      "name",
+      "license_type",
+      "expiration_date",
+      "city"
+    ]
+  },
+  "verify": {
+    "http_status": 200,
+    "assert_selector_present": "select#SelectStatus"
+  }
+}
