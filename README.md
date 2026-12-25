@@ -1,10 +1,30 @@
-# Small Business AI & Operations Guides
+# Small Business & Blue-Collar AI Operations Guides + Grok Bot Templates
 
-Plain-English software pricing comparisons, day-1 AI bot checklists, Muse real-time social/weather/regulatory/permit intelligence playbooks, official US government license portals across all 50 states, hidden contract traps, decision crossovers, and 22 empirically verified deterministic portal & API recipes.
+On-the-ground blue-collar field playbooks, copy-paste Grok Bot templates, zero-broker lead search tools, Muse real-time social/weather/regulatory/permit intelligence workflows, 75 verified 2026 SMB software pricing benchmarks, official US contractor license portals across all 50 states, hidden fee traps, break-even decision crossovers, and 22 empirically verified deterministic portal & API recipes.
 
 All prices, portals, DOM locators, Atom feeds, and open-data API fields were verified on 2026-12-25. See [`CREDITS.md`](CREDITS.md) for upstream attribution and [`CORRECTIONS.md`](CORRECTIONS.md) for our 24-hour update and rights policy.
 
-## What is inside (59 guides + 7 structured datasets + 22 deterministic recipes)
+## What is inside (67 guides + 8 copy-paste Grok Bot templates + 10 structured datasets + 22 live recipes)
+
+### Blue-collar field playbooks, prospecting & replacing manual ops (`guides/bluecollar/`)
+- [Blue-Collar Playbook: Landing Recurring Commercial Maintenance Contracts Using AI](guides/bluecollar/bluecollar-commercial-maintenance-contracts-playbook.md)
+- [Free Lead Search Tools and Prospecting Queries for Blue-Collar Trades (2026)](guides/bluecollar/bluecollar-free-lead-search-tools-and-queries.md)
+- [Turning Owner Know-How Into Bilingual Crew SOPs and Day-1 Checklists with AI](guides/bluecollar/bluecollar-hiring-onboarding-and-crew-sops-with-ai.md)
+- [Blue-Collar Lead Generation Playbook: 7 Ways to Win Jobs Without Paying Lead Brokers](guides/bluecollar/bluecollar-lead-generation-without-paid-brokers.md)
+- [Blue-Collar Field Pricing Math: Markup vs Margin, Loaded Labor Floor, and Change Orders](guides/bluecollar/bluecollar-pricing-markup-and-change-order-tricks.md)
+- [Replacing 10 Manual Blue-Collar Office Chores with AI Agents (Before & After Map)](guides/bluecollar/bluecollar-replacing-10-manual-office-chores-with-ai.md)
+- [Truck-Cab Phone-Only AI Workflows: Voice Memos, Receipts, Photos, and Site Change Orders](guides/bluecollar/bluecollar-truck-cab-voice-and-photo-workflows.md)
+- [Blue-Collar On-the-Ground AI Field Handbook (Zero Coding, Phone-First)](guides/bluecollar/bluecollar-zero-tech-ai-field-handbook.md)
+
+### Copy-paste Grok Bot / AI assistant templates (`templates/grok-bots/`)
+- [Grok Bot Template #1: Instant Missed-Call Textback, Emergency Triage & Intake (EN + ES)](templates/grok-bots/grok-bot-01-missed-call-textback-and-intake.md)
+- [Grok Bot Template #2: Truck-Cab Voice Memo to Good / Better / Best Written Estimate](templates/grok-bots/grok-bot-02-voice-note-to-good-better-best-estimate.md)
+- [Grok Bot Template #3: Dead-Estimate & Past-Customer Revival Machine (Zero Ad Spend)](templates/grok-bots/grok-bot-03-dead-quote-and-past-customer-reviver.md)
+- [Grok Bot Template #4: Local Commercial B2B Prospecting & Maintenance Contract Pitcher](templates/grok-bots/grok-bot-04-commercial-b2b-prospecting-and-pm-pitch.md)
+- [Grok Bot Template #5: Job Completion Summary, 2-Hour Review Request & Polite Invoice Chaser](templates/grok-bots/grok-bot-05-field-photo-to-job-report-and-invoice-chaser.md)
+- [Grok Bot Template #6: Trade-Accurate English <-> Spanish Crew Work-Order & Safety Translator](templates/grok-bots/grok-bot-06-spanish-english-crew-dispatcher-translator.md)
+- [Grok Bot Template #7: Wholesale Supplier Quote Checker & Margin Guardian](templates/grok-bots/grok-bot-07-supplier-quote-checker-and-parts-runner.md)
+- [Grok Bot Template #8: The "Stop Working Until 10 PM" End-of-Day Office Replacer](templates/grok-bots/grok-bot-08-owner-night-shift-office-replacer.md)
 
 ### Muse real-time social, weather, regulatory & market intelligence (`guides/muse/`)
 - [Muse Daily Federal Register Compliance Radar for Small Businesses (OSHA, EPA, FMCSA, SBA)](guides/muse/muse-federal-register-compliance-radar.md)
@@ -100,6 +120,9 @@ All prices, portals, DOM locators, Atom feeds, and open-data API fields were ver
 - [`recipes/wa_lni_contractors_api.json`](recipes/wa_lni_contractors_api.json): Washington L&I Contractor License Verification (Tier-0 Socrata JSON + Tier-2 UI Fallback)
 
 ### Structured machine-readable datasets (`data/`)
+- [`data/grok_bot_templates.jsonl`](data/grok_bot_templates.jsonl): 8 ready-to-paste Grok Bot templates for trades and local service shops.
+- [`data/bluecollar_manual_to_ai_map.jsonl`](data/bluecollar_manual_to_ai_map.jsonl): 10 manual office chores mapped to concrete AI agent replacements and hours saved.
+- [`data/bluecollar_lead_search_tools.jsonl`](data/bluecollar_lead_search_tools.jsonl): 12 zero/low-cost local lead & prospecting workflows replacing paid lead brokers.
 - [`data/software_pricing.jsonl`](data/software_pricing.jsonl): 75 verified 2026 SMB software pricing records.
 - [`data/state_contractor_boards_50.jsonl`](data/state_contractor_boards_50.jsonl): 52 official US contractor/trade licensing portals (all 50 states, DC, PR).
 - [`data/portal_recipes_index.jsonl`](data/portal_recipes_index.jsonl): 22 empirically verified deterministic public-portal and real-time Muse feed recipes.

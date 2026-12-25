@@ -8,11 +8,13 @@ LOCAL_PATH_RE = re.compile(r"(?:^|\s)/(?:home|Users)/[a-zA-Z0-9._-]+")
 INVIS_RANGES = ((8203, 8204), (8206, 8207), (8234, 8238), (8288, 8303), (65279, 65279), (917504, 917631))
 
 
-def test_all_59_guides_indexed_and_clean():
+def test_all_67_guides_and_8_templates_indexed_and_clean():
     guides = sorted((ROOT / "guides").rglob("*.md"))
-    assert len(guides) == 59, f"expected 59 guides, found {len(guides)}"
+    templates = sorted((ROOT / "templates").rglob("*.md"))
+    assert len(guides) == 67, f"expected 67 guides, found {len(guides)}"
+    assert len(templates) == 8, f"expected 8 Grok Bot templates, found {len(templates)}"
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for g in guides:
+    for g in guides + templates:
         rel = str(g.relative_to(ROOT))
         assert rel in readme, f"{rel} missing from README.md"
         txt = g.read_text(encoding="utf-8")
@@ -23,8 +25,11 @@ def test_all_59_guides_indexed_and_clean():
         assert not any(lo <= ord(c) <= hi for c in txt for lo, hi in INVIS_RANGES), f"invisible unicode in {rel}"
 
 
-def test_all_7_jsonl_datasets_valid():
+def test_all_10_jsonl_datasets_valid():
     specs = [
+        ("grok_bot_templates.jsonl", 8, "file"),
+        ("bluecollar_manual_to_ai_map.jsonl", 10, "template"),
+        ("bluecollar_lead_search_tools.jsonl", 12, "url"),
         ("software_pricing.jsonl", 75, "url"),
         ("state_contractor_boards_50.jsonl", 52, "url"),
         ("portal_recipes_index.jsonl", 22, "target_url"),
@@ -45,7 +50,7 @@ def test_all_7_jsonl_datasets_valid():
             if "url" in key:
                 assert val.startswith("https://"), f"{name}: bad url {val}"
             else:
-                assert (ROOT / val).is_file(), f"{name}: missing guide {val}"
+                assert (ROOT / val).is_file(), f"{name}: missing file {val}"
 
 
 def test_all_22_deterministic_recipes_valid_and_anti_captcha_safe():
